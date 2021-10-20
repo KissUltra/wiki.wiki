@@ -3,7 +3,7 @@
 
 Hardware <br />
 
-**[FCFC Ultra](https://github.com/KissUltra/wiki/wiki/Hardware:-FCFC-Ultra)** <br />
+**[Ultra FCFC](https://github.com/KissUltra/wiki/wiki/Hardware:-FCFC-Ultra)** <br />
 **[Ultra PDB](https://github.com/KissUltra/wiki/wiki/Hardware:-Ultra-PDB)** <br />
 
 ULTRA OSD <br />
