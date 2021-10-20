@@ -2,8 +2,9 @@ Most of the parameters can be changed on Ultra in the same, coherent way. Here i
 
 You can use right stick for editing different parameters on ULTRA.
 
-First you need to select parameter you want to edit. Use **UP**, **DOWN**, **LEFT** and **RIGHT**
-to navigate to desired parameter.
+First you need to select parameter you want to edit. Use **UP**, **DOWN** to navigate to desired parameter and **LEFT** and **RIGHT**
+to navigate between parameter pages.
+
 
 <img src="https://raw.githubusercontent.com/wiki/KissUltra/wiki/images/osd-param-edit-1.png" alt="OSD Select parameter" width="400">
 
