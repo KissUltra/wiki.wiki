@@ -9,3 +9,22 @@ save best calibration level value.
 
 Please reboot FC after that.
 
+You can check your OSD sync level any time from Hardware Tools -> Video Sync Test tool.
+
+<img src="https://raw.githubusercontent.com/wiki/KissUltra/wiki/images/osd-sync-test-menu.png" alt="Video Sync Test" width="400">
+
+The test takes about 30 seconds, and video will flicker and disappear during that time.
+
+<img src="https://raw.githubusercontent.com/wiki/KissUltra/wiki/images/osd-sync-test-progress.png" alt="Video Sync Progress" width="400">
+
+At the end of the test, you will see result and 3 numbers... 
+
+<img src="https://raw.githubusercontent.com/wiki/KissUltra/wiki/images/osd-sync-test-progress.png" alt="Video Sync Result" width="400">
+
+MIN   695 - minimal acceptable sync level for your camera
+CONF  800 - configured sync level
+MAX   928 - maximum acceptable sync level for your camera
+
+Keeping configured sync level at the center of the chart helps keep osd in sync. But on some setups, moving it 25% up or
+down also can improve osd stability. For most cameras values 750-800 are normal.
+
