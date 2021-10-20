@@ -9,7 +9,7 @@ The commands can be short (less than 0.5 sec) and long (more than 2 second).
 
 It is possible to have 10 different commands on one stick.
 
-Hold the right stick to the **LEFT** to exit any menu.
+Hold stick to the **LEFT** to exit any menu.
 You can use **RIGHT** or **SELECT** to enter any menu.
 
 After any performed change, ULTRA will present you a summary screen with changes you just made.
