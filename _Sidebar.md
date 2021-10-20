@@ -9,10 +9,10 @@ Hardware <br />
 
 ULTRA OSD <br />
 
-**[General Navigation](https://github.com/KissUltra/wiki/wiki/OSD:-General-Navigation)** <br />
-**[Edit Parameters](https://github.com/KissUltra/wiki/wiki/OSD:-Edit-Parameters)** <br />
-**[Video Sync Level Calibration](https://github.com/KissUltra/wiki/wiki/Video-Sync-Level-Calibration)** <br />
-**[DJI Configuration](https://github.com/KissUltra/wiki/wiki/OSD:-DJI-Configuration)** <br />
+[General Navigation](https://github.com/KissUltra/wiki/wiki/OSD:-General-Navigation) <br />
+[Edit Parameters](https://github.com/KissUltra/wiki/wiki/OSD:-Edit-Parameters) <br />
+[Video Sync Level Calibration](https://github.com/KissUltra/wiki/wiki/Video-Sync-Level-Calibration) <br />
+[DJI Configuration](https://github.com/KissUltra/wiki/wiki/OSD:-DJI-Configuration) <br />
 
 Tuning and References<br />
 
