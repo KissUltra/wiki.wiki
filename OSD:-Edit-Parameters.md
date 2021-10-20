@@ -1,5 +1,4 @@
-Most of the parameters can be changed on ultra in same, coherent way. Here is the short explanation how
-to use Ultra parameter editor.
+Most of the parameters can be changed on Ultra in the same, coherent way. Here is a short explanation of Ultra parameter editor.
 
 You can use right stick for editing different parameters on ULTRA.
 
