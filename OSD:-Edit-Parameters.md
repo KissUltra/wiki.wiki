@@ -35,7 +35,9 @@ to see what you change and how it flew after.
 
 <img src="https://raw.githubusercontent.com/wiki/KissUltra/wiki/images/osd-param-edit-6.png" alt="OSD Summary" width="400">
 
-You can select action you would like to perform with **LEFT** and **RIGHT** and confirming it with **SELECT**.
+You can select action you would like to perform with **LEFT** and **RIGHT** and confirming it with **SELECT**. 
+
+You can return to the editor by **HOLDING LEFT**.
 
 Attention! Some parameters are not "**LIPO SAFE**"... If you change them, you will be requested to reboot your Ultra!
 
