@@ -17,4 +17,4 @@ Tuning and References<br />
 **[Default Tune](https://github.com/KissUltra/wiki/wiki/Tuning:-Default-Tune)** <br />
 **[BLHeli32 Dividers](https://github.com/KissUltra/wiki/wiki/Tuning:-BLHeli32-Dividers)** <br />
 **[Ultra PDB Wiring](https://github.com/KissUltra/wiki/wiki/Tuning:-Ultra-PDB)** <br />
-**[KISS Ultra Wiring Diagram](https://blog.seidel-philipp.de/kiss-ultra-flight-controller-anschlussplan-wiringplan/)** <br />
+- **[KISS Ultra Wiring Diagram](https://blog.seidel-philipp.de/kiss-ultra-flight-controller-anschlussplan-wiringplan/)** <br />
