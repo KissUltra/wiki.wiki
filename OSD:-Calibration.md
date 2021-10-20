@@ -19,11 +19,11 @@ The test takes about 30 seconds, and video will flicker and disappear during tha
 
 At the end of the test, you will see result and 3 numbers... 
 
-<img src="https://raw.githubusercontent.com/wiki/KissUltra/wiki/images/osd-sync-test-progress.png" alt="Video Sync Result" width="400">
+<img src="https://raw.githubusercontent.com/wiki/KissUltra/wiki/images/osd-sync-test-result.png" alt="Video Sync Result" width="400">
 
-MIN   695 - minimal acceptable sync level for your camera
-CONF  800 - configured sync level
-MAX   928 - maximum acceptable sync level for your camera
+MIN   695 - minimal acceptable sync level for your camera<br/>
+CONF  800 - configured sync level<br/>
+MAX   928 - maximum acceptable sync level for your camera<br/>
 
 Keeping configured sync level at the center of the chart helps keep osd in sync. But on some setups, moving it 25% up or
 down also can improve osd stability. For most cameras values 750-800 are normal.
