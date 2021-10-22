@@ -2,7 +2,6 @@ If you are using BLHeli32 ESC with Ultra, you have several ways to get esc telem
 
 <img src="https://raw.githubusercontent.com/wiki/KissUltra/wiki/images/blheli-connector.png" alt="BLHeli Conector" width="400"><br/>
 
-
 **Digital (DShot) Telemetry**
 
 Some rare escs with 4 installed shunts can provide fully compatible with Kiss DShot telemetry for Ultra. In this case,
@@ -15,7 +14,9 @@ Some BLHeli escs are providing partial telemetry. Only volts and motor rpms will
 wire. Those ESCs have 1 shunt resistor and capable to measure TOTAL current consumed by the quad. In this case you can
 do so-called CC (Camera Control) hack and connect **CURR** wire to Ultra **CC** pad. Of course, you will have to tell
 Ultra that cc pad will be used for current sensing, and NOT for camera control. This can be done in analog osd / osd mirror,
-FC Setup -> Advanced page.
+FC Setup -> Advanced page. 
+
+**Please make sure that voltage on CURR pad of esc cannot be higher than 3.3v!!!!**
 
 <img src="https://raw.githubusercontent.com/wiki/KissUltra/wiki/images/cc-hack.png" alt="CC Hack" width="400">
 
