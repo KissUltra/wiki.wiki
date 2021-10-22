@@ -1,5 +1,5 @@
 **[Home](https://github.com/KissUltra/wiki/wiki)** <br />
-**[Getting Started](https://github.com/KissUltra/wiki/wiki/Getting-Started)** <br />
+<!--**[Getting Started](https://github.com/KissUltra/wiki/wiki/Getting-Started)** <br />-->
 
 Hardware <br />
 
