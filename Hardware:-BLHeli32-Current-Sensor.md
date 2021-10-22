@@ -1,6 +1,6 @@
-<img src="https://raw.githubusercontent.com/wiki/KissUltra/wiki/images/blheli-connector.png" alt="BLHeli Conector" width="400">
-
 If you are using BLHeli32 ESC with Ultra, you have several ways to get esc telemetry like Current, Voltage and Consumed mAh.
+
+<img src="https://raw.githubusercontent.com/wiki/KissUltra/wiki/images/blheli-connector.png" alt="BLHeli Conector" width="400">
 
 **Digital (DShot) Telemetry**
 
