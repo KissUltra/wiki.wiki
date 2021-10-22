@@ -28,7 +28,7 @@ In some cases, BLHeli esc can even send wrong or hardcoded values for voltage...
 like 18.6v or 11.6v - you can turn of digital telemetry COMPLETELY and rely on ultra voltage sensor. To do so, you just 
 need to set your serial 5 port function to DISABLED. That's it. No more digital telemetry, and all will work fine. 
 
-<img src="https://raw.githubusercontent.com/wiki/KissUltra/wiki/images/ser5-disabled.png" alt="Disabling serial 5" width="400">
+<img src="https://raw.githubusercontent.com/wiki/KissUltra/wiki/images/ser5-disabled.png" alt="Disabling serial 5" width="400"><br />
 
 **Current Sensor Calibration Procedure**
 
