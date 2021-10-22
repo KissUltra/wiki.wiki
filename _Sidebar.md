@@ -25,5 +25,3 @@ Tuning and References<br />
 
 Tips and tricks<br />
 [Firmware Rescue Mode](https://github.com/KissUltra/wiki/wiki/Firmware:-Rescue-Mode)<br />
-
-https://github.com/KissUltra/wiki/wiki/Firmware:-Rescue-Mode
