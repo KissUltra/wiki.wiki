@@ -46,7 +46,10 @@ To get to this value, you need to perform following procedure.
 
 <img src="https://raw.githubusercontent.com/wiki/KissUltra/wiki/images/cc-tool.png" alt="CC Tool" width="400">
 
-That's it. You just calubrated your analog current sensor of your Ultra!
+Keep in mind, current sensor calibration pages will be visible in the OSD menu ONLY when cc pad mode
+has been changed to current sensor.
+
+That's it. You just successfully calibrated analog current sensor of your Ultra!
 
 
 
