@@ -2,6 +2,7 @@ If you are using BLHeli32 ESC with Ultra, you have several ways to get esc telem
 
 <img src="https://raw.githubusercontent.com/wiki/KissUltra/wiki/images/blheli-connector.png" alt="BLHeli Conector" width="400">
 
+
 **Digital (DShot) Telemetry**
 
 Some rare escs with 4 installed shunts can provide fully compatible with Kiss DShot telemetry for Ultra. In this case,
