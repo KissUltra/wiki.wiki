@@ -10,7 +10,7 @@ Hardware <br />
 [Wiring Tips](https://github.com/KissUltra/wiki/wiki/Hardware:-Wiring-Tips)<br />
 [Motor Pads](https://github.com/KissUltra/wiki/wiki/Hardware:-Motor-Pads)<br />
 
-ULTRA OSD <br />
+OSD <br />
 
 [General Navigation](https://github.com/KissUltra/wiki/wiki/OSD:-General-Navigation) <br />
 [Edit Parameters](https://github.com/KissUltra/wiki/wiki/OSD:-Edit-Parameters) <br />
