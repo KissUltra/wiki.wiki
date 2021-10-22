@@ -1,8 +1,8 @@
-If for some reasons, your firmware update process failed, and your ultra
+If for some reasons, your firmware update process failed, and your ULTRA
 doesnt start as usual, you can reflash it using **RESCUE MODE**.
 Here is the sequence you have to perform. 
 
-- Connect ultra to USB
+- Connect ULTRA to USB
 - Start standalone GUI or visit WEB GUI at https://kiss-ultra.com
 - **CLICK** BOOT button on ULTRA. Blue LED will start blinking FAST
 - Connect GUI
