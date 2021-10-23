@@ -18,4 +18,4 @@ Right 0.4V
 Select 1.6V
 ```
 
-### Foxier
+### Foxeer
