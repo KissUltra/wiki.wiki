@@ -9,6 +9,7 @@ Hardware <br />
 
 [Wiring Tips](https://github.com/KissUltra/wiki/wiki/Hardware:-Wiring-Tips)<br />
 [Motor Pads](https://github.com/KissUltra/wiki/wiki/Hardware:-Motor-Pads)<br />
+[Camera Control](https://github.com/KissUltra/wiki/wiki/Hardware:-Camera-Control)<br />
 
 OSD <br />
 
