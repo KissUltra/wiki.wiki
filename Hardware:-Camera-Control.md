@@ -6,16 +6,6 @@ The camera control voltages can be configured in Ultra Setup tool:
 
 Below are voltage settings from some of the main camera manufacturers.
 
-### Caddx
-
-| Button | Voltage |
-| --------- | --------- |
-| Up | 1.2 |
-| Down | 0.1 |
-| Left | 1.7 |
-| Right | 0.7 |
-| Select | 2.1 |
-
 ### RunCam (**DEFAULT**)
 
 | Button | Voltage |
@@ -26,5 +16,14 @@ Below are voltage settings from some of the main camera manufacturers.
 | Right | 0.4 |
 | Select | 1.6 |
 
+### Caddx
+
+| Button | Voltage |
+| --------- | --------- |
+| Up | 1.2 |
+| Down | 0.1 |
+| Left | 1.7 |
+| Right | 0.7 |
+| Select | 2.1 |
 
 ### Foxeer
