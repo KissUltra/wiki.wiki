@@ -10,5 +10,12 @@ Select 2.1V
 ```
 
 ### RunCam
+```
+Up 0.8V
+Down 0.0V
+Left 1.2V
+Right 0.4V
+Select 1.6V
+```
 
 ### Foxier
