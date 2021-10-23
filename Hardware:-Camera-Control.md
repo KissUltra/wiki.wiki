@@ -27,3 +27,11 @@ Below are voltage settings from some of the main camera manufacturers.
 | Select | 2.1 |
 
 ### Foxeer
+
+| Button | Voltage |
+| --------- | --------- |
+| Up | ? |
+| Down | ? |
+| Left | ? |
+| Right | ? |
+| Select | ? |
