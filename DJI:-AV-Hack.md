@@ -1,5 +1,3 @@
-# DJI AV Hack
-
 This little hack can give you **FULL ACCESS** to all Ultra OSD functions from DJI googles. 
 
 All you need is old camera (as far as it is capable to send some sort of video signal) and few wires / connectors.
