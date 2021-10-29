@@ -8,6 +8,6 @@ And since Ultra OSD can work at the same time with DJI - you get access to all f
 
 <img src="https://raw.githubusercontent.com/wiki/KissUltra/wiki/images/dji-av-hack.jpg" alt="DJI AV HACK" width="400">
 
-# Proof of life
+# Video: Proof of life
 
 [![Ultra DJI HACK](https://img.youtube.com/vi/LudHgEhWGDw/0.jpg)](https://www.youtube.com/watch?v=LudHgEhWGDw)
