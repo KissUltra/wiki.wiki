@@ -8,7 +8,7 @@ Basic idea is to solder connector on the quad side, that has Vin, Vout, CGND and
 adapter for DJI googles. Well, you get the rest. Then you pretty much have analog fpv feed without video transmitter.
 And since Ultra OSD can work at the same time with DJI - you get access to all functionality of Ultra.
 
-<img src="https://raw.githubusercontent.com/wiki/KissUltra/wiki/images/dji-av-hack.png" alt="DJI AV HACK" width="400">
+<img src="https://raw.githubusercontent.com/wiki/KissUltra/wiki/images/dji-av-hack.jpg" alt="DJI AV HACK" width="400">
 
 # Proof of life
 
