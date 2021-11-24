@@ -24,9 +24,9 @@ Below are voltage settings from some of the main camera manufacturers.
 | --------- | --------- |
 | Up | 1.4 |
 | Down | 0.0 |
-| Left | 1.9 |
+| Left | 1.6 |
 | Right | 0.8 |
-| Select | 2.3 |
+| Select | 2.0 |
 
 ### Caddx
 
