@@ -21,7 +21,7 @@ OSD <br />
 
 Tuning and References<br />
 
-[Default Tune](https://github.com/KissUltra/wiki/wiki/Tuning:-Default-Tune)<br />
+[Kiss Legacy Tune](https://github.com/KissUltra/wiki/wiki/Tuning:-Default-Tune)<br />
 
 
 Tips and tricks<br />
