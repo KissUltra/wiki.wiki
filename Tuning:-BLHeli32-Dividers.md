@@ -6,5 +6,5 @@ KISS Ultra flight controllers from BLHeli32 ESCs, but the data returned from eac
 | --------- | --------- | ------- |
 | Hobbywing | XRotor Micro 32bit 60A 4-6S 30x30 4in1 ESC | 1161 |
 | Aikon | AK32PRO V3 32Bit 55A 3-6S 30x30 4in1 | 2045 |
-| Holybro | Tekko f4 metal 4in1 65amp | 1515 |
+| Holybro | Tekko f4 metal 4in1 65amp | 1422 |
 | Aikon | RaceDragon 32bit 45amp | 1898 |
