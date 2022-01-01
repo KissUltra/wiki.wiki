@@ -29,5 +29,6 @@ Tips and tricks<br />
 [Firmware Rescue Mode](https://github.com/KissUltra/wiki/wiki/Firmware:-Rescue-Mode)<br />
 [BLHeli32 Current Sensor](https://github.com/KissUltra/wiki/wiki/Hardware:-BLHeli32-Current-Sensor)<br />
 [BLHeli32 Dividers](https://github.com/KissUltra/wiki/wiki/Tuning:-BLHeli32-Dividers)<br />
+[BLHeli32 Settings](https://github.com/KissUltra/wiki/wiki/BLHeli32-Settings)<br />
 [DJI AV Hack](https://github.com/KissUltra/wiki/wiki/DJI:-AV-Hack)<br />
 
