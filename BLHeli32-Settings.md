@@ -1,0 +1,1 @@
+#Recommended BL32 settings
