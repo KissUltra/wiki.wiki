@@ -19,9 +19,9 @@ OSD <br />
 [Video Sync Level Calibration](https://github.com/KissUltra/wiki/wiki/Video-Sync-Level-Calibration) <br />
 [DJI Configuration](https://github.com/KissUltra/wiki/wiki/OSD:-DJI-Configuration) <br />
 
-Tuning and References<br />
+Tuning and Defaults<br />
 
-[Kiss Legacy Tune](https://github.com/KissUltra/wiki/wiki/Tuning:-Kiss-Legacy-Default-Tune)<br />
+[Kiss Ultra Defaults](https://github.com/KissUltra/wiki/wiki/Tuning:-Kiss-Legacy-Default-Tune)<br />
 
 
 Tips and tricks<br />
