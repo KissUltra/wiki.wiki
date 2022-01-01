@@ -21,7 +21,7 @@ OSD <br />
 
 Tuning and Defaults<br />
 
-[Kiss Ultra Defaults](https://github.com/KissUltra/wiki/wiki/Tuning:-Kiss-Legacy-Default-Tune)<br />
+[Kiss Ultra Factory Defaults](https://github.com/KissUltra/wiki/wiki/Tuning:-Kiss-Ultra-Factory-Defaults)<br />
 
 
 Tips and tricks<br />
