@@ -22,6 +22,7 @@ OSD <br />
 Tuning and Defaults<br />
 
 [Kiss Ultra Factory Defaults](https://github.com/KissUltra/wiki/wiki/Tuning:-Kiss-Ultra-Factory-Defaults)<br />
+[Kiss Ultra Cheat Codes](https://github.com/KissUltra/wiki/wiki/ULTRA-CHEAT-CODES)<br />
 
 
 Tips and tricks<br />
