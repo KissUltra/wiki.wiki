@@ -1,4 +1,4 @@
-## Recommended ESC settings
+### Recommended ESC settings
 
 https://github.com/bitdump/BLHeli
 * 32.8.3 is recommended for the new code for variable pwm using eRPM instead of throttle
