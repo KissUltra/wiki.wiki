@@ -12,7 +12,7 @@ Update: I recently (Dec. '21/Jan. '22) purchased Tekko F4 65As which came flashe
 
 BLH 32.8.2 hex and settings for Tekko32 F4 65A Metal ESCs:
 
-(esc setting screenshot)
-(fw screenshot)
+<img src="https://raw.githubusercontent.com/wiki/KissUltra/wiki/images/Tekko32_F4_65A_BLH_32.8.2_Settings.png" alt="BLHeli ESC Settings"><br/><br/>
+<img src="https://raw.githubusercontent.com/wiki/KissUltra/wiki/images/Tekko32_F4_65A_BLH_32.8.2_Hex.png" alt="BLHeli ESC Settings"><br/>
 
 https://github.com/bitdump/BLHeli/releases
