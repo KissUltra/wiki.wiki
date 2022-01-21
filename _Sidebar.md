@@ -4,7 +4,8 @@
 Hardware <br />
 
 [Ultra FCFC Info](https://github.com/KissUltra/wiki/wiki/Hardware:-FCFC-Ultra)<br />
-[Ultra FCFC Wiring Diagram](https://blog.seidel-philipp.de/kiss-ultra-flight-controller-anschlussplan-wiringplan/)<br />
+[Ultra FCFC Wiring Diagram](https://raw.githubusercontent.com/wiki/KissUltra/wiki/images/KISS_ULTRA_Flight-Controller_Anschlussplan_Wiringplan.png)<br />
+
 [Ultra PDB](https://github.com/KissUltra/wiki/wiki/Hardware:-Ultra-PDB)<br />
 
 [Wiring Tips](https://github.com/KissUltra/wiki/wiki/Hardware:-Wiring-Tips)<br />
@@ -33,3 +34,4 @@ Tips and tricks<br />
 [BLHeli32 Settings](https://github.com/KissUltra/wiki/wiki/BLHeli32-Settings)<br />
 [DJI AV Hack](https://github.com/KissUltra/wiki/wiki/DJI:-AV-Hack)<br />
 
+<!--[Ultra FCFC Wiring Diagram](https://blog.seidel-philipp.de/kiss-ultra-flight-controller-anschlussplan-wiringplan/)<br />-->
