@@ -30,6 +30,9 @@ This will install the drivers so Windows knows how to interact with the devices 
 
 <img src="https://raw.githubusercontent.com/wiki/KissUltra/wiki/images/root1.png" alt="root1.png" width="400">
 
+<br/>
+<br/>
+
 <img src="https://raw.githubusercontent.com/wiki/KissUltra/wiki/images/root.png" alt="root.png" width="400">
 
 3. Navigate to https://testing.fpv.wtf/ Run install wftos, follow prompts.
