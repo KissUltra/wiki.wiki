@@ -19,6 +19,7 @@ OSD <br />
 [OSD Editor](https://github.com/KissUltra/wiki/wiki/OSD:-Editor) <br />
 [Video Sync Level Calibration](https://github.com/KissUltra/wiki/wiki/Video-Sync-Level-Calibration) <br />
 [DJI Configuration](https://github.com/KissUltra/wiki/wiki/OSD:-DJI-Configuration) <br />
+[DJI ROOT Hack](https://github.com/KissUltra/wiki/wiki/DJI:-Root-Hack.md) <br />
 
 Tuning and Defaults<br />
 
