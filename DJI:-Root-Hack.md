@@ -22,7 +22,7 @@ https://www.dji.com/downloads/softwares/dji-assistant-2-dji-fpv-series
 This will install the drivers so Windows knows how to interact with the devices when they are plugged in via USB. After running the installer, you don't need to actually run DJI Assistant unless you need to upgrade your firmware to the supported version.
 
 
-**Steps**
+**Steps:**
 
 1. Remove SD card from googles, plug in goggles to USB, power on.
 
@@ -55,7 +55,7 @@ This will install the drivers so Windows knows how to interact with the devices 
 
 <img src="https://raw.githubusercontent.com/wiki/KissUltra/wiki/images/serial.png" alt="serial.png" width="400">
 
-11.   Select canvas mode **DJI Canvas**.
+11. Select canvas mode **DJI Canvas**.
 
 <img src="https://raw.githubusercontent.com/wiki/KissUltra/wiki/images/msp-osd.png" alt="msp-osd.png" width="400">
 
