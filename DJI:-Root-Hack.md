@@ -81,7 +81,7 @@ This will install the drivers so Windows knows how to interact with the devices 
 
 18. Restart msp-osd by cycling to the DJI OSD and back using the BACK button.
 
-Now you can edit your OSD: https://github.com/KissUltra/wiki/wiki/OSD:-Editor
+Now you can edit your OSD: [OSD Editor](https://github.com/KissUltra/wiki/wiki/OSD:-Editor)<br />
 
 **Troubleshooting**
 
