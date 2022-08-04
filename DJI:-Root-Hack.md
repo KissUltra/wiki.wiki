@@ -1,6 +1,6 @@
 **DJI Root Hack**
 
-### _Disclaimer: Use it on YOUR OWN risk. We are NOT RESPONSIBLE for damages to DJI devices caused by this hack._
+### _Disclaimer: Use it on YOUR OWN risk. We are NOT RESPONSIBLE for any damages to your DJI devices caused by this hack._
 
 WTFOS-configurator officially only supports rooting on **V01.00.0606** firmware!
 
