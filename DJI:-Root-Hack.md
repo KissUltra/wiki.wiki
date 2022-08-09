@@ -69,19 +69,15 @@ This will install the drivers so Windows knows how to interact with the devices 
 
 12. Repeat steps 6 - 11 for all air units/flight controllers with which you want to use MSP OSD.
 
-13. Install Fonts on DJI Gooles. Download the latest fonts package from https://github.com/bri3d/mcm2img/releases/download/latest/mcm2img-fonts.tar.gz
+13. Install Fonts on DJI Googles. Download the latest KISS ULTRA fonts archive from https://raw.githubusercontent.com/wiki/KissUltra/wiki/downloads/ultra_fonts_dji.zip
 
-14. Open the archive an navigate to folder ardupilot.
-
-15. Copy Files clarity.bin clarity_2.bin clarity_hd.bin clarity_hd_2.bin to the root folder of your DJI Googles.
-
-16. Rename the files to font - so you should have four files: font.bin, font_2.bin, font_hd.bin, font_hd_2.bin.
+14. Unzip files to the root of the googles SD card.
 
 <img src="https://raw.githubusercontent.com/wiki/KissUltra/wiki/images/font.png" alt="font.png" width="400">
 
-17. Unplug USB, if connected.
+15. Unplug USB, if connected.
 
-18. Restart msp-osd by cycling to the DJI OSD and back using the BACK button.
+16. Restart msp-osd by cycling to the DJI OSD and back using the BACK button.
 
 Now you can edit your OSD: [OSD Editor](https://github.com/KissUltra/wiki/wiki/OSD:-Editor)<br />
 
