@@ -67,7 +67,7 @@ This will install the drivers so Windows knows how to interact with the devices 
   - Once DJI OSD is running, press and hold goggles' Back button for 5 seconds (beyond when the display changes images.)
   - In a moment, the Kiss Ultra OSD should appear.
 
-12. Repeat steps 6 - 11 for all air units/flight controllers with which you want to use MSP OSD.
+12. Repeat steps 2 - 11 for all air units/flight controllers with which you want to use MSP OSD.
 
 13. Install Fonts on DJI Googles. Download the latest KISS ULTRA fonts archive from https://raw.githubusercontent.com/wiki/KissUltra/wiki/downloads/ultra_fonts_dji.zip
 
