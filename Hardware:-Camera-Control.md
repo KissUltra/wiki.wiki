@@ -28,15 +28,15 @@ Below are voltage settings from some of the main camera manufacturers.
 | Right | 0.8 |
 | Select | 2.0 |
 
-### RunCam (Phoenix 2)
+### RunCam (Phoenix 2 (blue))
 
 | Button | Voltage |
 | --------- | --------- |
-| Up | 1.2 |
-| Down | 0.1 |
-| Left | 1.7 |
-| Right | 0.7 |
-| Select | 2.1 |
+| Up | 1.4 |
+| Down | 0.0 |
+| Left | 1.88 |
+| Right | 0.82 |
+| Select | 2.2 |
 
 ### Caddx
 
