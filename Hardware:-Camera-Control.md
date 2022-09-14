@@ -28,7 +28,7 @@ Below are voltage settings from some of the main camera manufacturers.
 | Right | 0.8 |
 | Select | 2.0 |
 
-### RunCam (Phoenix 2 (blue))
+### RunCam (Phoenix 2 / blue)
 
 | Button | Voltage |
 | --------- | --------- |
