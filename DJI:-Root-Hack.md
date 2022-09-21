@@ -57,7 +57,7 @@ This will install the drivers so Windows knows how to interact with the devices 
 
 <img src="https://raw.githubusercontent.com/wiki/KissUltra/wiki/images/serial.png" alt="serial.png" width="400">
 
-11. Select canvas mode **DJI Canvas**. Before official release use dev web gui at https://ultra.anuta.org/
+11. Select canvas mode **DJI WTF**. 
 
 <img src="https://raw.githubusercontent.com/wiki/KissUltra/wiki/images/msp-osd.png" alt="msp-osd.png" width="400">
 
