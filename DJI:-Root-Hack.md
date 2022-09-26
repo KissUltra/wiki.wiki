@@ -28,7 +28,7 @@ This will install the drivers so Windows knows how to interact with the devices 
 
 1. Remove SD card from googles, plug in goggles to USB, power on.
 
-2. Navigate to https://testing.fpv.wtf/ Click Root, follow prompts.
+2. Navigate to https://fpv.wtf/ Click Root, follow prompts.
 
 <img src="https://raw.githubusercontent.com/wiki/KissUltra/wiki/images/root1.png" alt="root1.png" width="400">
 
@@ -37,7 +37,7 @@ This will install the drivers so Windows knows how to interact with the devices 
 
 <img src="https://raw.githubusercontent.com/wiki/KissUltra/wiki/images/root.png" alt="root.png" width="400">
 
-3. Navigate to https://testing.fpv.wtf/ Run install wftos, follow prompts.
+3. Navigate to https://fpv.wtf/ Run install wftos, follow prompts.
 
 4. Go to Package Manager.
 
@@ -47,7 +47,7 @@ This will install the drivers so Windows knows how to interact with the devices 
 
 6. Plug in air unit/lite to USB, power on.
 
-7. Navigate to https://testing.fpv.wtf/ Run install wftos.
+7. Navigate to https://fpv.wtf/ Run install wftos.
 
 8. Go to Package Manager Install the package **MSP OSD**.
 
