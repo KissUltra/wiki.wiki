@@ -69,15 +69,7 @@ This will install the drivers so Windows knows how to interact with the devices 
 
 12. Repeat steps 2 - 11 for all air units/flight controllers with which you want to use MSP OSD.
 
-13. Install Fonts on DJI Googles. Download the latest KISS ULTRA fonts archive from https://raw.githubusercontent.com/wiki/KissUltra/wiki/downloads/ultra_fonts_dji.zip
-
-14. Unzip files to the root of the googles SD card.
-
-<img src="https://raw.githubusercontent.com/wiki/KissUltra/wiki/images/font.png" alt="font.png" width="400">
-
-15. Unplug USB, if connected.
-
-16. Restart msp-osd by cycling to the DJI OSD and back using the BACK button.
+13. Unplug USB, if connected.
 
 Now you can edit your OSD: [OSD Editor](https://github.com/KissUltra/wiki/wiki/OSD:-Editor)<br />
 
