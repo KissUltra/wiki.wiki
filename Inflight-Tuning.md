@@ -1,7 +1,7 @@
 **Inflight tuning**
 
-From firmware 2.0.1-B40 ther is a possibility to change your PIDS during your flight. The idea is
-to allow you fine tune your baseline pids for better flight performance. ULTRA_DEFAULTS preset is
+From firmware 2.0.1-B40 there is a possibility to change your PIDS during your flight. The idea is
+to allow you fine tune your baseline PIDS for better flight performance. ULTRA_DEFAULTS preset is
 "de facto" the best starting tune for most of the setups, but if you want the best performance, you
 might adjust it just a little. This is all that it takes.
 
@@ -19,7 +19,7 @@ This is how i set it up:
 **Who to use**
 
 During flight, if you want to adjust any PID parameter, you just activate the Tuning selector switch.
-When activated, you will see parameter name, its current value and desired value. Knob must be set centered
+When activated, you will see parameter name, its current value and desired value. Knob must be centered
 on activation, otherwise you will have warning saying to do so. 
 
 <img src="https://raw.githubusercontent.com/wiki/KissUltra/wiki/images/tuning-example.png" alt="tuning-example.png" width="400">
@@ -32,18 +32,18 @@ Order of the parameters: Roll P, Roll I, Roll D, Pitch P, Pitch I, Pitch D, Yaw 
 
 The range that you can adjust depends on the parameter you choose. For example, for P you can adjust -1 ... +1.
 
-In some cases you want to adjust more. Then you have to circle around all pids to return to the same
+In some cases you want to adjust more. Then you have to circle around all PIDS to return to the same
 parameter and you can do -1 ... +1 more. This is done for safety so your quad will not freak out.
 
-After you done your tuning, and land, you can review your changes in the FC Setup tool of the osd. 
+After you done your tuning, and land, you can review your changes in the FC Setup tool of the OSD. 
 There you can SAVE new values to the flash, or cancel your tune completely and return to stored values.
-You also can just replug your lipo, and all changes you made in flight will be reverted.
+You also can just replug your battery, and all changes you made in flight will be reverted.
 
 **Happy tuning!**
 
 PS The tool is designed to be used with knob, but i think you can do some smart logic switch that can 
 emulate it on knob-less radios :)
 
-PPS Yes, it also works on HD osd :)
+PPS Yes, it also works on HD OSD :)
 
 PPPS Yes, you have to be in flight to do inflight tuning :)
