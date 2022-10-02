@@ -39,3 +39,6 @@ After you done your tuning, and land, you can review your changes in the FC Setu
 There you can SAVE new values to the flash, or cancel your tune completely and return to stored values.
 
 **Happy tuning!**
+
+PS The tool is designed to be used with knob, but i think you can do some smart logic switch that can 
+emulate it on knob-less radios.
