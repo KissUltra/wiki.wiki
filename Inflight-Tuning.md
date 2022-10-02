@@ -41,6 +41,8 @@ There you can SAVE new values to the flash, or cancel your tune completely and r
 **Happy tuning!**
 
 PS The tool is designed to be used with knob, but i think you can do some smart logic switch that can 
-emulate it on knob-less radios.
+emulate it on knob-less radios :)
 
 PPS Yes, it also works on HD osd :)
+
+PPPS Yes, you have to be in flight to do inflight tuning :)
