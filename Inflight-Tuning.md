@@ -16,7 +16,7 @@ This is how i set it up:
 
 <img src="https://raw.githubusercontent.com/wiki/KissUltra/wiki/images/tuning-aux.png" alt="tuning-aux.png" width="400">
 
-**Who to use**
+**How to use**
 
 During flight, if you want to adjust any PID parameter, you just activate the Tuning selector switch.
 When activated, you will see parameter name, its current value and desired value. Knob must be centered
