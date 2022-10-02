@@ -26,14 +26,14 @@ on activation, otherwise you will have warning saying to do so.
 
 After that you can rotate tuning knob to the negative or positive direction. New pid value will be immediately
 applied to the flight controller. When you done with changing and happy with result, you can deactivate
-tuning selector. Next activation of the tuning selector will activate next pid parameter.
+tuning selector. Next activation of the tuning selector will activate next pid parameter. 
 
 Order of the parameters: Roll P, Roll I, Roll D, Pitch P, Pitch I, Pitch D, Yaw P, Yaw I, Yaw D. 
 
 The range that you can adjust depends on the parameter you choose. For example, for P you can adjust -1 ... +1.
 
 In some cases you want to adjust more. Then you have to circle around all pids to return to the same
-parameter and you can do -1 ... +1 more. This is done for safety so your quad will not freak you.
+parameter and you can do -1 ... +1 more. This is done for safety so your quad will not freak out.
 
 After you done your tuning, and land, you can review your changes in the FC Setup tool of the osd. 
 There you can SAVE new values to the flash, or cancel your tune completely and return to stored values.
