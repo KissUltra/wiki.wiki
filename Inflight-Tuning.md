@@ -42,3 +42,5 @@ There you can SAVE new values to the flash, or cancel your tune completely and r
 
 PS The tool is designed to be used with knob, but i think you can do some smart logic switch that can 
 emulate it on knob-less radios.
+
+PPS Yes, it also works on HD osd :)
