@@ -37,7 +37,7 @@ parameter and you can do -1 ... +1 more. This is done for safety so your quad wi
 
 After you done your tuning, and land, you can review your changes in the FC Setup tool of the osd. 
 There you can SAVE new values to the flash, or cancel your tune completely and return to stored values.
-You also can just replug your lipo, and all changes will be reverted.
+You also can just replug your lipo, and all changes you made in flight will be reverted.
 
 **Happy tuning!**
 
