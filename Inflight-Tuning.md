@@ -47,3 +47,5 @@ emulate it on knob-less radios :)
 PPS Yes, it also works on HD OSD :)
 
 PPPS Yes, you have to be in flight to do inflight tuning :)
+
+PPPPS You can do smart combo for tuning selector. Set it for example on same switch as Turtle mode. TM - Medium. TS - High. :)
