@@ -1,6 +1,6 @@
 **Inflight tuning**
 
-From firmware 2.0.1-B40 there is a possibility to change your PIDS during your flight. The idea is
+From firmware 2.0.1-B39 there is a possibility to change your PIDS during your flight. The idea is
 to allow you fine tune your baseline PIDS for better flight performance. ULTRA_DEFAULTS preset is
 "de facto" the best starting tune for most of the setups, but if you want to have the best performance, you
 might adjust it just a little. This is all that it takes.
