@@ -42,8 +42,5 @@ You also can just replug your battery, and all changes you made in flight will b
 
 **Happy tuning!**
 
-PS The tool is designed to be used with knob, but i think you can do some smart logic switch that can 
-emulate it on knob-less radios :)
-
-PPS Yes, it also works on HD OSD :)
-PPPS Yes, you have to be in flight to do inflight tuning :)
+PS Yes, it also works on HD OSD :)
+PPS Yes, you have to be in flight to do inflight tuning :)
