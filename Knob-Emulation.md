@@ -99,7 +99,7 @@ Here are the values for each line.
 
 **Step 5c**:  Setup Left Momentary Incremental Steps -
 
-- Press Left momentary
+- Press LEFT momentary
 - Long press - - - and select Inc/Decrement
 - Change value to -1% (May need to increase this to -5% or more if “dial” is too slow)
 - Check box
