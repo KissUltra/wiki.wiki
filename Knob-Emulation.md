@@ -14,7 +14,9 @@ The following instructions will create a virtual “pot/knob” on your Tango 2 
 
 **Centering Knob**: Press Left switch + Right switch together to reset "pot/knob" to 0
 
-**IMPORTANT NOTE IF USING EXPRESSLRS: You will need to change the switch mode to WIDE in the ExpressLRS Lua: ExpressLRS Lua Script -> Switch Mode -> Wide**
+**IMPORTANT NOTE IF USING EXPRESSLRS: You will need to change the switch mode to WIDE in the ExpressLRS Lua:***
+
+        ExpressLRS Lua Script -> Switch Mode -> Wide
 
 **Virtual knob configuration**:
 
