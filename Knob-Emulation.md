@@ -1,7 +1,7 @@
-**Virtual KNOB**
+**Knob Emulation / Virtual KNOB**
 
-Note from FedorCommander. This can be used as Virtual Knob also for other functions if your radio
-does not have real knob. Big thanks to @theFPVGeek for making this setup and @EbrFPV for testing it.
+_Note from FedorCommander. This can be used as Virtual Knob also for other functions if your radio_
+_does not have real knob. Big thanks to @theFPVGeek for making this setup and @EbrFPV for testing it._
 
 The following instructions will create a virtual “pot/knob” on your Tango 2 transmitter 
 (or any other transmitter if desired) using 2 momentary switches.
@@ -51,7 +51,7 @@ ExpressLRS Lua Script -> Switch Mode -> Wide</span>
 
 **Step 3**: Outputs (5/11):  Add knob label
 
-**Step 3a**: Select the related output channel.  In ths example knob was previously created so yours screen will most likely NOT match this until steps are completed.
+**Step 3a**: Select the related output channel.  In this example knob was previously created so yours screen will most likely NOT match this until steps are completed.
 
 <img src="https://raw.githubusercontent.com/wiki/KissUltra/wiki/images/knob/image9.png" alt="image9.png" width="400">
 
@@ -96,7 +96,7 @@ Here are the values for each line.
 - Change value to +1% (May need to increase this to +5% or more if “dial” is too slow)
 - Check box
 
-**Step 5C**:  Setup Left Momentary Incremental Steps -
+**Step 5c**:  Setup Left Momentary Incremental Steps -
 
 Press Left momentary
 - Long press - - - and select Inc/Decrement
@@ -120,7 +120,7 @@ Press Left momentary
 **Final Step**: Validate Output
 
 - Turning Knob: Use Right switch to increment up (turn up pot) and Left switch to increment down (turn down pot)
-- Centering Knob: Press Left switch + Right switch together to reset "pot/knob" to 0
+- Centering the Knob: Press Left switch + Right switch together to reset "pot/knob" to 0
 
 Go to output screen and observe output and function
 
