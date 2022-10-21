@@ -35,6 +35,5 @@ Tips and tricks<br />
 [BLHeli32 Dividers](https://github.com/KissUltra/wiki/wiki/Tuning:-BLHeli32-Dividers)<br />
 [BLHeli32 Settings](https://github.com/KissUltra/wiki/wiki/BLHeli32-Settings)<br />
 [DJI AV Hack](https://github.com/KissUltra/wiki/wiki/DJI:-AV-Hack)<br />
-
-<!--[Ultra FCFC Wiring Diagram](https://blog.seidel-philipp.de/kiss-ultra-flight-controller-anschlussplan-wiringplan/)<br />-->
+[Knob Emulation](https://github.com/KissUltra/wiki/wiki/Knob-Emulation)<br />
 
