@@ -70,7 +70,7 @@ The following instructions will create a virtual “pot/knob” on your Tango 2 
 
  - V1:  Press on RIGHT momentary button (in this example SF is the R momentary)
  - AND Switch: Press LEFT momentary button (in this example SE is the L momentary)
- -  Note the << that needs to be changed as well
+ - Note the << that needs to be changed as well
 
 <img src="https://raw.githubusercontent.com/wiki/KissUltra/wiki/images/knob/image18.png" alt="image18.png" width="400">
 
@@ -99,7 +99,7 @@ Here are the values for each line.
 
 **Step 5c**:  Setup Left Momentary Incremental Steps -
 
-Press Left momentary
+- Press Left momentary
 - Long press - - - and select Inc/Decrement
 - Change value to -1% (May need to increase this to -5% or more if “dial” is too slow)
 - Check box
