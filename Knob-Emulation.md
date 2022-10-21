@@ -52,7 +52,7 @@ The following instructions will create a virtual “pot/knob” on your Tango 2 
 
 **Step 3**: Outputs (5/11):  Add knob label
 
-**Step 3a**: Select the related output channel.  In this example knob was previously created so yours screen will most likely NOT match this until steps are completed.
+**Step 3a**: Select the related output channel.  In this example knob was previously created so your screen will most likely NOT match this until steps are completed.
 
 <img src="https://raw.githubusercontent.com/wiki/KissUltra/wiki/images/knob/image9.png" alt="image9.png" width="400">
 
