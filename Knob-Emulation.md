@@ -11,11 +11,12 @@ The following instructions will create a virtual “pot/knob” on your Tango 2 
 **How to use virtual knob**:
 
 **Turning Knob**: Use Right switch to increment up (turn up pot) and Left switch to increment down (turn down pot)
+
+***
+
 **Centering Knob**: Press Left switch + Right switch together to reset "pot/knob" to 0
 
-<span style="color:red;">IMPORTANT NOTE IF USING EXPRESSLRS: You will need to change the switch mode to 
-WIDE in the ExpressLRS Lua:
-ExpressLRS Lua Script -> Switch Mode -> Wide</span>
+**IMPORTANT NOTE IF USING EXPRESSLRS: You will need to change the switch mode to WIDE in the ExpressLRS Lua: ExpressLRS Lua Script -> Switch Mode -> Wide**
 
 **Virtual knob configuration**:
 
