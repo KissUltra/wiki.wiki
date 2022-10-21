@@ -7,7 +7,8 @@ might adjust it just a little. This is all that it takes.
 
 **Prerequisites**
 
-You must have radio with analog KNOB, Switch and 2 extra channels you can spare.
+You must have radio with analog KNOB, Switch and 2 extra channels you can spare. If you dont have knob on your radio, you can emulate it using following manual [Knob Emulation / Virtual Knob](https://github.com/KissUltra/wiki/wiki/Knob-Emulation)
+
 
 Switch channel called Tuning selector is used to select one of the PID parameters you plan
 to tune, and KNOB channel (Tuning KNOB) is used to adjust it.
@@ -45,7 +46,4 @@ PS The tool is designed to be used with knob, but i think you can do some smart 
 emulate it on knob-less radios :)
 
 PPS Yes, it also works on HD OSD :)
-
 PPPS Yes, you have to be in flight to do inflight tuning :)
-
-PPPPS You can do smart combo for tuning selector. Set it for example on same switch as Turtle mode. TM - Medium. TS - High. :)
