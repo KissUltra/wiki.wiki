@@ -78,7 +78,7 @@ The following instructions will create a virtual “pot/knob” on your Tango 2 
 
 <img src="https://raw.githubusercontent.com/wiki/KissUltra/wiki/images/knob/image2.png" alt="image2.png" width="400">
 
-**Step 5**: Special Functions (8/11): Add LEFT (-1 increments), RIGHT (+1 increments), and Reset/Center  (May need to increase this to -5% or more if “dial” is too slow)
+**Step 5**: Special Functions (8/11): Add LEFT (-1 increments), RIGHT (+1 increments), and Reset/Center  (May need to increase this to -5% and +5% or more if “dial” is too slow)
 
 **Step 5a**:  Select each line one by one and configure following the proceeding steps
 
