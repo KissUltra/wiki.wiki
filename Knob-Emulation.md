@@ -20,7 +20,7 @@ The following instructions will create a virtual “pot/knob” on your Tango 2 
 
 **Virtual knob configuration**:
 
-**Step1: Flight Mode (2/11)**:  Add Global Variable
+**Step1**: Flight Mode (2/11): Add Global Variable
 
 **Step 1a**:  Select FM0
 
