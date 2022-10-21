@@ -43,4 +43,5 @@ You also can just replug your battery, and all changes you made in flight will b
 **Happy tuning!**
 
 PS Yes, it also works on HD OSD :)
+
 PPS Yes, you have to be in flight to do inflight tuning :)
