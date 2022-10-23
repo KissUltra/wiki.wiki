@@ -19,6 +19,11 @@ This is how i set it up:
 
 **How to use**
 
+From version B41, you can tune more parameters in flight (27 to be precise). You can select what actually you wanna tune 
+in Ultra SETUP page. By default, to avoid clutter, only PIDS will be enabled.
+
+<img src="https://raw.githubusercontent.com/wiki/KissUltra/wiki/images/ift.png" alt="ift.png" width="400">
+
 During flight, if you want to adjust any PID parameter, you just activate the Tuning selector switch.
 When activated, you will see parameter name, its current value and desired value. Knob must be centered
 on activation, otherwise you will have warning saying to do so. 
