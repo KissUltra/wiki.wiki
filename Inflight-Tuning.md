@@ -1,6 +1,6 @@
 **Inflight tuning**
 
-From firmware 2.0.1-B39 there is a possibility to change your PIDS during your flight. The idea is
+From firmware 2.0.1-B39 there is a possibility to change your PIDS, and from B41 - Rates and TPA during your flight. The idea is
 to allow you fine tune your baseline PIDS for better flight performance. ULTRA_DEFAULTS preset is
 "de facto" the best starting tune for most of the setups, but if you want to have the best performance, you
 might adjust it just a little. This is all that it takes.
@@ -20,7 +20,7 @@ This is how i set it up:
 **How to use**
 
 From version B41, you can tune more parameters in flight (27 to be precise). You can select what actually you wanna tune 
-in Ultra SETUP page. By default, to avoid clutter, only PIDS will be enabled.
+in Ultra SETUP page. By default, to avoid clutter and make it simplier - only PIDS will be enabled.
 
 <img src="https://raw.githubusercontent.com/wiki/KissUltra/wiki/images/ift.png" alt="ift.png" width="400">
 
