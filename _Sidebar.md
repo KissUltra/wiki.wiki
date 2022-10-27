@@ -5,6 +5,9 @@ Hardware <br />
 
 [Ultra FCFC Info](https://github.com/KissUltra/wiki/wiki/Hardware:-FCFC-Ultra)<br />
 [Ultra FCFC Wiring Diagram](https://raw.githubusercontent.com/wiki/KissUltra/wiki/images/KISS_ULTRA_Flight-Controller_Anschlussplan_Wiringplan.png)<br />
+[Ultra FCFC v2 Wiring Diagram](https://raw.githubusercontent.com/wiki/KissUltra/wiki/images/KISS_ULTRA2_Flight-Controller.png)<br />
+
+
 
 [Ultra PDB](https://github.com/KissUltra/wiki/wiki/Hardware:-Ultra-PDB)<br />
 
