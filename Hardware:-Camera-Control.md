@@ -59,12 +59,12 @@ Below are voltage settings from some of the main camera manufacturers.
 | Right | 0.7 |
 | Select | 2.1 |
 
-### Foxeer
+### Foxeer Toothless Mini 
 
 | Button | Voltage |
 | --------- | --------- |
-| Up | ? |
-| Down | ? |
-| Left | ? |
-| Right | ? |
-| Select | ? |
+| Up | 0.79 |
+| Down | 0.0 |
+| Left | 1.19 |
+| Right | 0.41 |
+| Select | 1.6 |
