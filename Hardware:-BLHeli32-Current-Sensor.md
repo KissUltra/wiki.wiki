@@ -2,8 +2,10 @@ If you are using BLHeli32 ESC with Ultra, you have several ways to get esc telem
 
 ## Important note for Ultra v2 users.
 
-    There are dedicated pin and pad on the Ultra v2 where current sensor can be connected. On esc connector, pin 6, and current sensor pad
-    next to it for soldering. YOU DONT NEED to do CC hack on Ultra v2. Just use pin on connector or, if you migrate from v1 and dont want to mess with connector - use solder pad.
+    There are dedicated pin and pad on the Ultra v2 where current sensor can be connected. 
+    On esc connector, pin 6, and current sensor pad
+    next to it for soldering. YOU DONT NEED to do CC hack on Ultra v2. Just use pin on 
+    connector or, if you migrate from v1 and dont want to mess with connector - use solder pad.
 
 
 
