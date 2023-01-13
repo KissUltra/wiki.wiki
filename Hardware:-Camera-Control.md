@@ -42,11 +42,11 @@ Below are voltage settings from some of the main camera manufacturers.
 
 | Button | Voltage |
 | --------- | --------- |
-| Up | 0.78 |
+| Up | 0.75 |
 | Down | 0.0 |
-| Left | 1.17 |
-| Right | 0.40 |
-| Select | 1.58 |
+| Left | 1.35 |
+| Right | 0.39 |
+| Select | 1.52 |
 
 
 ### Caddx
