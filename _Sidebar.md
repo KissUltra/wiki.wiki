@@ -8,13 +8,14 @@ Hardware <br />
 [Ultra FCFC Mini v1 Wiring Diagram](https://media.discordapp.net/attachments/927624136518406154/981935615727771688/Kiss_Ultra_Mini_Wiring_Diagram_v.3.jpg)<br />
 [Ultra FCFC v2 Wiring Diagram](https://raw.githubusercontent.com/wiki/KissUltra/wiki/images/KISS_ULTRA2_Flight-Controller.png)<br />
 
-
-
 [Ultra PDB](https://github.com/KissUltra/wiki/wiki/Hardware:-Ultra-PDB)<br />
 
 [Wiring Tips](https://github.com/KissUltra/wiki/wiki/Hardware:-Wiring-Tips)<br />
 [Motor Pads](https://github.com/KissUltra/wiki/wiki/Hardware:-Motor-Pads)<br />
 [Camera Control](https://github.com/KissUltra/wiki/wiki/Hardware:-Camera-Control)<br />
+
+Releases <br />
+[2.0.1-B44](https://github.com/KissUltra/wiki/wiki/Releases:-2.0.1-B44)<br />
 
 OSD <br />
 
@@ -38,6 +39,5 @@ Tips and tricks<br />
 [BLHeli32 Current Sensor](https://github.com/KissUltra/wiki/wiki/Hardware:-BLHeli32-Current-Sensor)<br />
 [BLHeli32 Dividers](https://github.com/KissUltra/wiki/wiki/Tuning:-BLHeli32-Dividers)<br />
 [BLHeli32 Settings](https://github.com/KissUltra/wiki/wiki/BLHeli32-Settings)<br />
-[DJI AV Hack](https://github.com/KissUltra/wiki/wiki/DJI:-AV-Hack)<br />
 [Knob Emulation](https://github.com/KissUltra/wiki/wiki/Knob-Emulation)<br />
 
