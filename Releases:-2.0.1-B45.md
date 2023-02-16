@@ -4,7 +4,8 @@
 
 New HD OSD mirror has been added to the GUI. Its full copy of your HD screen, so no more need to 
 overcook your air units when you want to edit osd or do whatever you want. The size of the mirror
-reflects available resolution of your HD system, so you can utilize all real estate of it.
+reflects available resolution of your HD system, so you can utilize all real estate of it. You dont 
+have to do anything, its fully automatic.
 
 
 ## MSP Serial baudrate
