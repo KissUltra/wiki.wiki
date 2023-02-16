@@ -5,7 +5,9 @@
 New HD OSD mirror has been added to the GUI. Its full copy of your HD screen, so no more need to 
 overcook your air units when you want to edit osd or do whatever you want. The size of the mirror
 reflects available resolution of your HD system, so you can utilize all real estate of it. You dont 
-have to do anything, its fully automatic.
+have to do anything, its fully automatic. Keep in mind, mirror reflects canvas of the OSD, not actual 
+display of the googles its rendered on. For example, if you fly 4:3 mode of dji, osd still will be 16x9!
+
 
 
 ## MSP Serial baudrate
