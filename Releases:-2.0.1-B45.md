@@ -2,6 +2,8 @@
 
 ## HD OSD Mirror
 
+<img src="https://raw.githubusercontent.com/wiki/KissUltra/wiki/images/hd_mirror.png" alt="HD Mirror" width="800">
+
 New HD OSD mirror has been added to the GUI. Its full copy of your HD screen, so no more need to 
 overcook your air units when you want to edit osd or do whatever you want. The size of the mirror
 reflects available resolution of your HD system, so you can utilize all real estate of it. You dont 
