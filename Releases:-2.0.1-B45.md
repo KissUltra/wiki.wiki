@@ -17,12 +17,12 @@ At the moment, 2 systems support it:
 
 * DJI WTF
 
-You have to enable it by opening CLI of WTF gui on the air unit and executing following commands:
+You have to enable it by opening CLI of WTF gui on the air unit and executing following 2 commands:
 
             package-config set msp-osd fast_serial true
             package-config apply msp-osd
 
-* HD0 (coming soon, but binaries for VTX available on the github). HD0 does baudrate selection automatic. 
+* HD0 (coming soon, but binaries for VTX available on the github). HD0 does automatic baudrate selection. 
 Use it on your own risk!
 
 <a href="https://github.com/ligenxxxx/hdzero-vtx/actions/runs/4162748158">DOWNLOAD HD0 Fast MSP Firmwares</a>
