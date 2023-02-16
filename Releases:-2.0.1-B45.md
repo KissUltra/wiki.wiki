@@ -35,7 +35,7 @@ FYI default baudrate is 115200... Fast is 230400.
 <a href="https://github.com/ligenxxxx/hdzero-vtx/actions/runs/4162748158">DOWNLOAD HD0 Fast MSP Firmwares</a>
 
 
-## Transparent HD fonts
+## Transparent HD Fonts
 
 In B45 you have possibility to use transparent fonts. It works now on DJI MSP and HD0. Walksnail coming soon (bug in custom fonts).
 HD0 technically CANNOT DO any trasparency, but i found nice way to trick it ;) This settings available in the ULTRA SETUP tool
