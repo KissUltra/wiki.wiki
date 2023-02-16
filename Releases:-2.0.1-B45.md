@@ -12,7 +12,7 @@ display of the googles its rendered on. For example, if you fly 4:3 mode of dji,
 
 
 
-## MSP Serial baudrate
+## MSP Fast Serial Baudrate
 
 <img src="https://raw.githubusercontent.com/wiki/KissUltra/wiki/images/fast_msp.png" alt="Fast MSP" width="800">
 
@@ -29,6 +29,8 @@ You have to enable it by opening CLI of WTF gui on the air unit and executing fo
 
 * HD0 (coming soon, but binaries for VTX available on the github). HD0 does automatic baudrate selection. 
 Use it on your own risk!
+
+FYI default baudrate is 115200... Fast is 230400.
 
 <a href="https://github.com/ligenxxxx/hdzero-vtx/actions/runs/4162748158">DOWNLOAD HD0 Fast MSP Firmwares</a>
 
