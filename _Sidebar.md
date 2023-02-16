@@ -15,6 +15,7 @@ Hardware <br />
 [Camera Control](https://github.com/KissUltra/wiki/wiki/Hardware:-Camera-Control)<br />
 
 Releases <br />
+[2.0.1-B45](https://github.com/KissUltra/wiki/wiki/Releases:-2.0.1-B45)<br />
 [2.0.1-B44](https://github.com/KissUltra/wiki/wiki/Releases:-2.0.1-B44)<br />
 
 OSD <br />
