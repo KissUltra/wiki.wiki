@@ -1,12 +1,13 @@
 # FW 2.0.1-B45
 
-HD OSD Mirror
+## HD OSD Mirror
 
 New HD OSD mirror has been added to the GUI. Its full copy of your HD screen, so no more need to 
 overcook your air units when you want to edit osd or do whatever you want. The size of the mirror
 reflects available resolution of your HD system, so you can utilize all real estate of it.
 
-MSP Serial baudrate
+
+## MSP Serial baudrate
 
 <img src="https://raw.githubusercontent.com/wiki/KissUltra/wiki/images/fast_msp.png" alt="Fast MSP" width="400">
 
@@ -14,22 +15,20 @@ This firmware supports twice faster serial communications bettween ultra and air
 
 At the moment, 2 systems support it:
 
-DJI WTF
+* DJI WTF
 
 You have to enable it by opening CLI of WTF gui on the air unit and executing following commands:
 
             package-config set msp-osd fast_serial true
             package-config apply msp-osd
 
-HD0 (coming soon, but binaries for VTX available on the github). HD0 does baudrate selection automatic. 
+* HD0 (coming soon, but binaries for VTX available on the github). HD0 does baudrate selection automatic. 
 Use it on your own risk!
 
 <a href="https://github.com/ligenxxxx/hdzero-vtx/actions/runs/4162748158">DOWNLOAD HD0 Fast MSP Firmwares</a>
 
 
-
-
-Transparent HD fonts
+## Transparent HD fonts
 
 In B45 you have possibility to use transparent fonts. It works now on DJI MSP and HD0. Walksnail coming soon.
 
