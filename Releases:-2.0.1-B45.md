@@ -30,7 +30,8 @@ Use it on your own risk!
 
 ## Transparent HD fonts
 
-In B45 you have possibility to use transparent fonts. It works now on DJI MSP and HD0. Walksnail coming soon.
+In B45 you have possibility to use transparent fonts. It works now on DJI MSP and HD0. Walksnail coming soon (bug in custom fonts).
+HD0 technically CANNOT DO any trasparency, but i found nice way to trick it ;)
 
 <img src="https://raw.githubusercontent.com/wiki/KissUltra/wiki/images/trasnparent_hd.png" alt="Transparent fonts" width="400">
 
