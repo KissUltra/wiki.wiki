@@ -12,7 +12,7 @@ display of the googles its rendered on. For example, if you fly 4:3 mode of dji,
 
 ## MSP Serial baudrate
 
-<img src="https://raw.githubusercontent.com/wiki/KissUltra/wiki/images/fast_msp.png" alt="Fast MSP" width="400">
+<img src="https://raw.githubusercontent.com/wiki/KissUltra/wiki/images/fast_msp.png" alt="Fast MSP" width="800">
 
 This firmware supports twice faster serial communications bettween ultra and air unit.
 
@@ -36,7 +36,7 @@ Use it on your own risk!
 In B45 you have possibility to use transparent fonts. It works now on DJI MSP and HD0. Walksnail coming soon (bug in custom fonts).
 HD0 technically CANNOT DO any trasparency, but i found nice way to trick it ;) This settings available in the ULTRA SETUP tool.
 
-<img src="https://raw.githubusercontent.com/wiki/KissUltra/wiki/images/trasnparent_hd.png" alt="Transparent fonts" width="400">
+<img src="https://raw.githubusercontent.com/wiki/KissUltra/wiki/images/trasnparent_hd.png" alt="Transparent fonts" width="800">
 
 You can get new fonts here:
 
