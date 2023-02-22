@@ -10,6 +10,8 @@ reflects available resolution of your HD system, so you can utilize all real est
 have to do anything, its fully automatic. Keep in mind, mirror reflects canvas of the OSD, not actual 
 display of the googles its rendered on. For example, if you fly 4:3 mode of dji, osd still will be 16:9!
 
+Of course, is possible to emulate 4:3 mode in the GUI.
+
 
 
 ## MSP Fast Serial Baudrate
