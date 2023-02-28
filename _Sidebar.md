@@ -29,6 +29,8 @@ OSD <br />
 [Video Sync Level Calibration](https://github.com/KissUltra/wiki/wiki/Video-Sync-Level-Calibration) <br />
 [DJI Configuration](https://github.com/KissUltra/wiki/wiki/OSD:-DJI-Configuration) <br />
 [DJI ROOT Hack](https://github.com/KissUltra/wiki/wiki/DJI:-Root-Hack) <br />
+<a href="https://raw.githubusercontent.com/wiki/KissUltra/wiki/downloads/ULTRA_FONTS_B45.zip">ULTRA HD Fonts</a>
+
 
 Tuning and Defaults<br />
 
