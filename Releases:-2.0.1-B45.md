@@ -24,10 +24,10 @@ At the moment, 2 systems support it:
 
 * DJI WTF
 
-You have to enable it by opening CLI of WTF gui on the air unit and executing following 2 commands:
+You have to enable it by opening CLI of WTF gui on the air unit and executing following command (copy paste it):
 
-            package-config set msp-osd fast_serial true
-            package-config apply msp-osd
+            package-config set msp-osd fast_serial true && package-config apply msp-osd
+            
 
 * HD0 (coming soon, but binaries for VTX available on the github). HD0 does automatic baudrate selection. 
 Use it on your own risk!
