@@ -13,4 +13,4 @@ If you add some value, you will feel increase of the quad "snappiness". Start sl
 
 For normal casual pilots values 25-50 is a good range. For extreme freestyle 80-100. Find your value :)
 
-You can also change it from OSD (FC Setup, Page 4)
+You can also change it from OSD (FC Setup, Page 4) or from crossfire lua.
