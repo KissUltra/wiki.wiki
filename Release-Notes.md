@@ -1,6 +1,6 @@
 # Release notes
 
-###2.0.1-B48
+#### 2.0.1-B48
 
 - Added mouse support for osd mirror (Thank you MikeP, Alin Victor, EbrFPV and many others for testing and feedback!)
 - Added flight performance parameters to inflight tuning (AF and BF)
