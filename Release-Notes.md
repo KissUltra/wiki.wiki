@@ -1,4 +1,8 @@
-#### 2.0.1-B48
+#### 2.0.1-B49 (Upcoming)
+
+- Fixed bug with wrong cc pad mode set, when config was migrated from v1 blheli setup to v2 kiss setup. (Thank you Alin Victor)
+
+#### 2.0.1-B48 (Latest)
 
 - Added mouse support for osd mirror (Thank you MikeP, Alin Victor, EbrFPV and many others for testing and feedback!)
 - Added flight performance parameters to inflight tuning (AF and BF)
