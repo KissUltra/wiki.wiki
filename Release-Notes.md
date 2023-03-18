@@ -24,8 +24,6 @@ For new features GUI 3.0.23 required.
 
 If you are using canvas mode - you DONT have to update. Thanks parasite_fpv for spotting the bug :)
 
-[More info](https://github.com/KissUltra/wiki/wiki/Releases:-2.0.1-B46)<br />
-
 #### 2.0.1-B45
 
 - Added HD OSD mirror
@@ -45,7 +43,7 @@ If you are using canvas mode - you DONT have to update. Thanks parasite_fpv for 
 
 Big thanks to all you guys for testing and feedback on this release!
 
-More info: https://github.com/KissUltra/wiki/wiki/Releases:-2.0.1-B44
+[More info](https://github.com/KissUltra/wiki/wiki/Releases:-2.0.1-B44)<br />
 
 #### 2.0.1-B43
 
