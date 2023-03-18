@@ -19,10 +19,6 @@ Releases <br />
 
 [All releases](https://github.com/KissUltra/wiki/wiki/Release-Notes)<br />
 
-[2.0.1-B47](https://github.com/KissUltra/wiki/wiki/Releases:-2.0.1-B47)<br />
-[2.0.1-B45](https://github.com/KissUltra/wiki/wiki/Releases:-2.0.1-B45)<br />
-[2.0.1-B44](https://github.com/KissUltra/wiki/wiki/Releases:-2.0.1-B44)<br />
-
 OSD <br />
 
 [General Navigation](https://github.com/KissUltra/wiki/wiki/OSD:-General-Navigation) <br />
