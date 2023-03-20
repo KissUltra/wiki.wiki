@@ -1,6 +1,6 @@
 **Inflight tuning**
 
-From firmware 2.0.1-B39 there is a possibility to change your PIDS, and from B41 - Rates and TPA during your flight, B38 - accelrelation and braking factors. The idea is
+From firmware 2.0.1-B39 there is a possibility to change your PIDS, and from B41 - Rates and TPA during your flight, B48 - accelelation and braking factors. The idea is
 to allow you fine tune your baseline PIDS for better flight performance. ULTRA_DEFAULTS preset is
 "de facto" the best starting tune for most of the setups, but if you want to have the best performance, you
 might adjust it just a little. This is all that it takes.
