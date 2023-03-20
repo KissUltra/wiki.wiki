@@ -19,3 +19,4 @@ Select **SAVE** or **CANCEL** buttons and then click **SELECT** to perform desir
 
 <img src="https://raw.githubusercontent.com/wiki/KissUltra/wiki/images/menu-save.png" alt="Menu Save" width="400">
 
+B48 note. You can use your mouse in OSD Mirror for navigation and changing of parameters. Very easy! The message will appear on the osd screens that support mouse modes.
