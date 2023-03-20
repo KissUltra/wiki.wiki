@@ -33,7 +33,6 @@ OSD <br />
 Tuning and Defaults<br />
 
 [Kiss Ultra Inflight tuning](https://github.com/KissUltra/wiki/wiki/Inflight-Tuning)<br />
-<!--[Kiss Ultra Factory Defaults](https://github.com/KissUltra/wiki/wiki/Tuning:-Kiss-Ultra-Factory-Defaults)<br />-->
 [Kiss Ultra Flight Performance](https://github.com/KissUltra/wiki/wiki/Kiss-Ultra-Cheat-Codes)<br />
 [Kiss Ultra krunked Tuning Guides](https://krunked-fpv.github.io/kiss-tuning/)<br />
 
