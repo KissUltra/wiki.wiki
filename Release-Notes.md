@@ -2,6 +2,7 @@
 
 - Fixed bug with wrong cc pad mode set, when config was migrated from v1 blheli setup to v2 kiss setup. (Thank you Alin Victor)
 - Added Factory Reset. GUI 3.0.24 required.
+- Added GUI presets to OSD (FC config, Pids page, hold select)
 
 #### 2.0.1-B48 (Latest)
 
