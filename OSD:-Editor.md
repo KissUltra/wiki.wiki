@@ -1,5 +1,8 @@
 OSD Editor can be opened from main menu of the Ultra.
 
+B48 note. You can use your mouse in osd mirror now. Double click on the sensor will open the sensor config menu, and
+click on context icon (next to back button) will open sensor visibility menu.
+
 <img src="https://raw.githubusercontent.com/wiki/KissUltra/wiki/images/osd-editor-1.png" alt="OSD editor menu" width="400">
 
 There are 2 modes in the editor... When you open editor, you will end up in "browser" mode. You can use
