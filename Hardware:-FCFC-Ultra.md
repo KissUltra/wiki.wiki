@@ -43,3 +43,18 @@
 - Removed odd things like pentacopters, cars and other noice.
 - Web GUI without installation available at https://kiss-ultra.com/
 - OSD-Mirror
+
+# V2 changes
+
+- Added protection on ALL data lines
+- Added ESD protection on usb connection
+- Changed 5v bec (1.7A-2A), enough to power buzzers, vtx and camera. Its 6s rated but
+capable if 8s 🙂
+- 2 separate 5v lines, one for receiver (works on usb) and one for fpv (works only on lipo)
+- Dedicated current sensor pad, and extra pin on esc connector!
+- Changed pinout for FPV part, way cleaner now
+- Baro moved to the bottom side of fc, protected from sun
+- Integrated spike adsorber
+- New gyro IIM-42652
+- Removed some useless pads, cleaner pcb
+- Same hex firmware for all ultra FCs
