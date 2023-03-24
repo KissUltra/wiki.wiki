@@ -1,3 +1,7 @@
+#### 2.0.1-B50 (Upcoming)
+
+- Open bottle of Champagne :)
+
 #### 2.0.1-B49 (Latest)
 
 - Added Factory Reset. GUI 3.0.24 required.
