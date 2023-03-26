@@ -1,7 +1,7 @@
 #### 2.0.1-B50 (Upcoming)
 
 - Open bottle of Champagne :)
-- Fixed startup messages not visible on HD systems. They just too slow to boot ;)
+- Fixed startup messages visibility on HD systems. HD is just too slow to boooooooooooooooot ;)
 
 #### 2.0.1-B49 (Latest)
 
