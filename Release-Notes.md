@@ -2,7 +2,7 @@
 
 - Open bottle of Champagne (live stream) :)
 - Fixed startup messages visibility on HD systems. HD is just too slow to boooooooooooooooot ;)
-- Disabled Factory Reset if lipo is connected.
+- Disabled Factory Reset functionality/button if lipo is connected.
 
 #### 2.0.1-B49 (Latest)
 
