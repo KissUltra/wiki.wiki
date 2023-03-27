@@ -1,6 +1,6 @@
 #### 2.0.1-B50 (Upcoming)
 
-- Open bottle of Champagne :)
+- Open bottle of Champagne (live stream) :)
 - Fixed startup messages visibility on HD systems. HD is just too slow to boooooooooooooooot ;)
 
 #### 2.0.1-B49 (Latest)
