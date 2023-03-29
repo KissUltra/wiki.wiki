@@ -1,6 +1,7 @@
 #### 2.0.1-B50 (Upcoming)
 
 - Open bottle of Champagne (live stream) :)
+- Added DJI O3 HD OSD support
 - Fixed startup messages visibility on HD systems. HD is just too slow to boooooooooooooooot ;)
 - Disabled Factory Reset functionality/button if lipo is connected (Safety first!)
 
