@@ -47,5 +47,5 @@ A: On ULTRA v2 you certainly can. On ULTRA v1 - big no. It will fry 5v bec in ce
 Q: **How do i setup my radio for ULTRA?**
 
 A: Radio MUST be configured with TAER channel order. Trim your channels ON the radio till you see 1500 in the data output page
-of the GUI.
+of the GUI. It is recommended to have separate model on the radio for Ultra (or any other KISS FC)
 ***
