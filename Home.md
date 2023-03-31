@@ -44,3 +44,8 @@ Q: **Can i power FPV system (VTX and CAM) from ULTRA?**
 
 A: On ULTRA v2 you certainly can. On ULTRA v1 - big no. It will fry 5v bec in certain conditions.
 ***
+Q: **How do i setup my radio for ULTRA?**
+
+A: Radio MUST be configured with TAER channel order. Trim your channels ON the radio till you see 1500 in the data output page
+of the GUI.
+***
