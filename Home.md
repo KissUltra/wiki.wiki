@@ -12,7 +12,24 @@ Q: What ESC can i use with ULTRA?
 
 A: Pretty much any recent ESC will work. For maximum performance, we recommend ESC with support of DShot2400. Kiss ESC, Any BlHELI32 esc on F0, F3 and F4 chips (that marked DShot1200 max) will work just fine. Fettec works too but using OneWire is NOT recommended.
 ***
-Q: Will i see Current and MAH readings from BLHeli ESC? 
+Q: Will i see Current and mAH readings from BLHeli ESC? 
 
 A: Yes, but you need to connect CUR wire to dedicated pad on Ultra V2 or CC pad on Ultra V1. [More info](https://github.com/KissUltra/wiki/wiki/Hardware:-BLHeli32-Current-Sensor)
 ***
+Q: Do i need to use gummies to mount ULTRA?
+
+A: As any other Kiss flight controller, ULTRA doesnt need soft mounting. The best way to mount it is ImpulseRC rubber standoffs. 
+We do not concider it soft mount because well, they dont filter anything and may just relief stress on fc when you crash.
+It is recommended to mount ESC soft!
+***
+Q: What OSD is supported on ULTRA?
+
+A: Ultra comes with following OSDs. 
+- Analog
+- MSP OSD
+- HD0 Canvas
+- DJI WTF Canvas
+- DJI O3 Normal
+- DJI O3 HD
+- Avatar
+ 
