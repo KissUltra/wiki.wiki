@@ -27,7 +27,7 @@ It is recommended to mount ESC soft!
 ***
 Q: **What OSD is supported on ULTRA?**
 
-A: Ultra comes with following OSDs. 
+A: ULTRA comes with following OSDs. 
 - Analog (full graphical osd with transparency)
 - MSP OSD
 - HD0 Canvas
@@ -48,4 +48,10 @@ Q: **How do i setup my radio for ULTRA?**
 
 A: Radio MUST be configured with TAER channel order. Trim your channels ON the radio till you see 1500 in the data output page
 of the GUI. It is recommended to have separate model on the radio for Ultra (or any other KISS FC)
+***
+Q: **Do i need to backup ULTRA configuration before firmware update?**
+
+A: You don't. ULTRA never looses its configuration. You certainly can of course. Keep in mind, that OSD configuration 
+can be backed up from OSD page of the GUI separately from FC configuration. Its made for people who want to share same
+OSD config on multiple quads.
 ***
