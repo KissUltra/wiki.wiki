@@ -32,11 +32,11 @@ A: Ultra comes with following OSDs.
 - DJI O3 HD
 - Avatar
 ***
-Q: **Can i power my super loud beeper with lipo battery from Ultra?** 
+Q: **Can i power my super loud beeper with lipo battery from ULTRA?** 
 
-A: On Ultra v2 you certainly can. On Ultra v1 - big no. It will fry 5v bec in certain conditions.
+A: On ULTRA v2 you certainly can. On ULTRA v1 - big no. It will fry 5v bec in certain conditions.
 ***
-Q: **Can i power FPV system (VTX and CAM) from Ultra?**
+Q: **Can i power FPV system (VTX and CAM) from ULTRA?**
 
-A: On Ultra v2 you certainly can. On Ultra v1 - big no. It will fry 5v bec in certain conditions.
+A: On ULTRA v2 you certainly can. On ULTRA v1 - big no. It will fry 5v bec in certain conditions.
 ***
