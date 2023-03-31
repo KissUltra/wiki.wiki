@@ -11,7 +11,7 @@ Q: **Which ESC can i use with ULTRA?**
 
 A: Pretty much any recent ESC will work. For maximum performance, we recommend ESC with support of DShot2400. Kiss ESC, Any BlHELI32 esc on F0, F3 and F4 chips (that marked DShot1200 max) will work just fine. Fettec works too but using OneWire is NOT recommended. All mentioned above ESCs support ESC passthrough on ultra for ease of configuration. ESC also (partially) can be configured from the GUI or OSD.
 ***
-Q: **Will i see Current and mAH readings from BLHeli32 ESC? **
+Q: **Will i see Current and mAH readings from BLHeli32 ESC?**
 
 A: Yes, but you need to connect CUR wire to dedicated pad on Ultra V2 or CC pad on Ultra V1. [More info](https://github.com/KissUltra/wiki/wiki/Hardware:-BLHeli32-Current-Sensor)
 ***
