@@ -24,7 +24,7 @@ It is recommended to mount ESC soft!
 Q: What OSD is supported on ULTRA?
 
 A: Ultra comes with following OSDs. 
-- Analog
+- Analog (full graphical osd with transparency)
 - MSP OSD
 - HD0 Canvas
 - DJI WTF Canvas
@@ -32,5 +32,11 @@ A: Ultra comes with following OSDs.
 - DJI O3 HD
 - Avatar
 ***
-Q:  
-A:
+Q: Can i power my super loud beeper with lipo battery from Ultra? 
+
+A: On Ultra v2 you certainly can. On Ultra v1 - big no. It will fry 5v bec in certain conditions.
+***
+Q: Can i power FPV system (VTX and CAM) from Ultra?
+
+A: On Ultra v2 you certainly can. On Ultra v1 - big no. It will fry 5v bec in certain conditions.
+**
