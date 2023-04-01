@@ -60,3 +60,11 @@ Q: **Does ULTRA have RTH?**
 A: Yes, it does. You just need GPS unit and thats pretty much it. Default configuration is OK for 99% cases. You also need to 
 calibrate accelerometer and assign RTH switch on AUX channel. You also can change Altitude source to BARO. That will allow more precise altitude tracking with less available GPS satellites. If you feel comfortable with RTH, you can set lower maximum throttle to say 1700 or 1650. That will make RTH tad sluggish but will be easier for your LIPOs. Default return altitude (0) is +50 meters ABOVE maximum flown altitude. 
 ***
+Q: **How can i enter ULTRA OSD?**
+
+A: Just hold yaw left for 3 seconds. 
+***
+Q: **How can i change something in ULTRA OSD?**
+
+A: Do select action. Its right stick moved to any corner (diagonally).
+***
