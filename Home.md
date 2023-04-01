@@ -71,4 +71,12 @@ A: Do 'SELECT' action. Its right stick moved to ANY corner (diagonally).
 Q: **What is deadband?**
 
 A: ULTRA does minimum filtering on RC signal. In most cases, gimbals aren't ideal and their values jitter. You can see it on data output page of the GUI or Receiver test tool of OSD. Deadband makes FC ignore that jitter around center. Its recommended to set it to 5-10 on roll and pitch. To avoid undesired yawing during throttle stick movement it is recommended to set yaw deadband to even higher value around 10-20.
+***
+Q: **What is Soft Arm?**
+
+A: Soft arm disables pid controller between arming and moving throttle above 5%. It sounds nicer on the HD footage, and in certain way u can use it for "i like to check my props with idle up" scenario. As any other time, armed quad is DANGEROUS! So treat it with respect and caution.
+***
+Q: **What is Throttle Scaling**
+
+A: OG Kiss firmware never used RC throttle range between MinCommand and MinThrottle. Its about 7% of throttle resolution. Enabling Throttle Scaling puts that throttle range back to good use.
 *** 
