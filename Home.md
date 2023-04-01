@@ -66,5 +66,5 @@ A: Just hold yaw left for 3 seconds.
 ***
 Q: **How can i change something in ULTRA OSD?**
 
-A: Do select action. Its right stick moved to any corner (diagonally).
+A: Do 'SELECT' action. Its right stick moved to ANY corner (diagonally).
 ***
