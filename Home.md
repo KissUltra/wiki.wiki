@@ -86,3 +86,7 @@ and to dial it in "just right" you need to enter right value of Sync Level in Ul
 Q: **Can I put ULTRA to factory defaults?**
 
 A: Sure you can. Since version 2.0.1-B49 you can go to FC Flasher tab of the GUI, and click on Factory Reset button. ULTRA internal storage WILL be formatted. Just follow the wizard pages. 
+***
+Q: **Does ULTRA have easter eggs?**
+
+A: Yeap... Go to main menu on analog osd, do throttle up and down 6 times fast. And you will see one :)
