@@ -83,4 +83,8 @@ A: OG Kiss firmware never used RC throttle range between MinCommand and MinThrot
 Q: **My analog OSD is jumping all over the screen! What to do?**
 
 A: Any analog OSD relies on the sync pulses from the camera to align OSD with video. All cameras have quite different level of the sync,
-and to dial it in "just right" you need to enter right value of Sync Level in Ultra setup menu. [More Info](https://github.com/KissUltra/wiki/wiki/Video-Sync-Level-Calibration) 
+and to dial it in "just right" you need to enter right value of Sync Level in Ultra setup menu. [More Info](https://github.com/KissUltra/wiki/wiki/Video-Sync-Level-Calibration)
+***
+Q: **Can I put ULTRA to factory defaults?**
+
+A: Sure you can. Since version 2.0.1-B49 you can go to FC Flasher tab of the GUI, and click on Factory Reset button. ULTRA internal storage WILL be formatted. Just follow the wizard pages. 
