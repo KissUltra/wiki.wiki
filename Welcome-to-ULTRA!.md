@@ -11,7 +11,7 @@ A: Pretty much any recent ESC will work. For maximum performance, we recommend E
 ***
 Q: **What are recommended BLHeli32 settings for ULTRA?**
 
-A: Timing 23. 48khz locked.
+A: For 5 inch quads - Timing 23. 48khz locked.
 ***
 Q: **Will i see Current and mAH readings from BLHeli32 ESC?**
 
