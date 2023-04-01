@@ -79,4 +79,8 @@ A: Soft arm disables pid controller between arming and moving throttle above 5%.
 Q: **What is Throttle Scaling**
 
 A: OG Kiss firmware never used RC throttle range between MinCommand and MinThrottle. Its about 7% of throttle resolution. Enabling Throttle Scaling puts that throttle range back to good use.
-*** 
+***
+Q: **My analog OSD is jumping all over the screen! What to do?**
+
+A: Any analog OSD relies on the sync pulses from the camera to align OSD with video. All cameras have quite different level of the sync,
+and to dial it in "just right" you need to enter right value of Sync Level in Ultra setup menu. [More Info](https://github.com/KissUltra/wiki/wiki/Video-Sync-Level-Calibration) 
