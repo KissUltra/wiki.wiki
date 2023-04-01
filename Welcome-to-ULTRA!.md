@@ -1,5 +1,3 @@
-# Welcome to Kiss Ultra Wiki!
-
 The pages here contain information on how to use the different models of the KISS Ultra and it's accessories.
 You can find frequently asked questions and answers below. Please read it carefully before doing something
 you might regret later :)
