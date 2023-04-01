@@ -64,7 +64,7 @@ A: Just hold yaw left for 3 seconds.
 ***
 Q: **How can i change something in ULTRA OSD?**
 
-A: Do 'SELECT' action. Its right stick moved to ANY corner (diagonally). [More Info] (https://github.com/KissUltra/wiki/wiki/OSD:-General-Navigation)
+A: Do 'SELECT' action. Its right stick moved to ANY corner (diagonally). [More Info](https://github.com/KissUltra/wiki/wiki/OSD:-General-Navigation)
 ***
 Q: **What is Deadband?**
 
