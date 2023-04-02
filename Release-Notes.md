@@ -1,11 +1,11 @@
-#### 2.0.1-B50 (Upcoming)
+#### 2.0.1-B50 (Latest)
 
 - Open bottle of Champagne (live stream) :)
 - Added DJI O3 HD OSD support
 - Fixed startup messages visibility on HD systems. HD is just too slow to boooooooooooooooot ;)
 - Disabled Factory Reset functionality/button if lipo is connected (Safety first!)
 
-#### 2.0.1-B49 (Latest)
+#### 2.0.1-B49
 
 - Added Factory Reset. GUI 3.0.24 required.
 - Added GUI presets to OSD (FC config, PIDS page, hold select)
