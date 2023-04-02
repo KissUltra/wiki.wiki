@@ -90,3 +90,7 @@ A: Sure you can. Since version 2.0.1-B49 you can go to FC Flasher tab of the GUI
 Q: **Does ULTRA have easter eggs?**
 
 A: Yeap... Go to main menu on analog osd, do throttle up and down 6 times fast. And you will see one :)
+***
+Q: **Does ULTRA have flight statistics?**
+
+A: Yeap... Go to main menu after your flight, and you will see statistics per flight.
