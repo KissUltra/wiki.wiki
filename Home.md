@@ -98,4 +98,4 @@ A: Yeap... Go to main menu after your flight, and you will see statistics per fl
 Q: **How do i turn on Airmode?**
 
 A: AirMode? There is **NO** AirMode on Ultra. PID controller is **active** when your Throttle value greater than MinCommand. So, you can think 
-its always on :) 
+its always on when you have MinCommand set to 1000 (default) :) 
