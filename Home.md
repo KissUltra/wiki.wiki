@@ -21,7 +21,7 @@ Q: **Do i need to use 'gummies' to mount ULTRA?**
 
 A: As any other Kiss flight controller, ULTRA doesn't need soft mounting. The best way to mount it is ImpulseRC rubber standoffs. 
 We do not consider it soft mount because well, they don't filter anything and may just relief stress on ULTRA when you crash.
-It is recommended to mount ESC soft!
+It is recommended to mount ESC soft! And yes, IRC standoffs ARE different then Matek ones. For some people it makes difference.
 ***
 Q: **What OSD is supported on ULTRA?**
 
