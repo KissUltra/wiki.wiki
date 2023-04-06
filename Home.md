@@ -33,6 +33,8 @@ A: ULTRA comes with following OSDs.
 - DJI O3 Normal
 - DJI O3 HD
 - Avatar
+All digital OSDs are different, and we try to use as much features as they provide. OSD Mirror (OSD tab in the GUI) shows you EXACT copy
+of the OSD you will see in your googles.
 ***
 Q: **Can i power my super loud beeper with lipo battery from ULTRA?** 
 
