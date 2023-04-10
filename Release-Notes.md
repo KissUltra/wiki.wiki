@@ -1,3 +1,12 @@
+#### 2.0.1-B51 (Upcoming)
+- Added DSHOT telemetry motor rpm info calculation to adaptive filter logic :) Works with _ALL_ ESCS.
+- Added separate sensors source for Voltage and Current
+- Added different battery types (Lipo, HV and Li-ion)
+- Added receiver center point and calibration
+- Changed filtering on voltage and current analog sensors
+- Removed Serial 5 hack for blheli32
+- Removed ESC Telemetry/VTX combined option from serial port configuration
+
 #### 2.0.1-B50 (Latest)
 
 - Open bottle of Champagne (live stream) :)
