@@ -3,6 +3,7 @@
 - Added separate sensors source for Voltage and Current
 - Added different battery types (Lipo, HV and Li-ion)
 - Added receiver center point and calibration
+- Added current to data output graph, in System
 - Changed filtering on voltage and current analog sensors
 - Removed Serial 5 hack for blheli32
 - Removed ESC Telemetry/VTX combined option from serial port configuration
