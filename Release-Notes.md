@@ -7,6 +7,7 @@
 - Changed filtering on voltage and current analog sensors
 - Removed Serial 5 hack for blheli32
 - Removed ESC Telemetry/VTX combined option from serial port configuration
+- Fixed duration error in the statistic on experimental mode
 
 #### 2.0.1-B50 (Latest)
 
