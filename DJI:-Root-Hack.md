@@ -87,7 +87,7 @@ https://github.com/fpv-wtf/margerine#tldr
 
 [Download fonts](https://raw.githubusercontent.com/wiki/KissUltra/wiki/downloads/ULTRA_FONTS_B45.zip)
 and copy content of the DJI_FTW folder to SD card on your googles and you will be able to use EXTENDED and TRANSPARENT 
-fonts (Configuration in ULTRA SETUP menu)
+fonts (Configuration in ULTRA SETUP menu). New fonts will be included to msp_osd 0.11.0. PR pending.
 
 
 **Developers:**
