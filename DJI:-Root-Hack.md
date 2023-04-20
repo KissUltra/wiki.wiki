@@ -83,7 +83,7 @@ This has another prerequisite of node.js: https://nodejs.org/
 **Fonts:**
 
 [Download fonts](https://raw.githubusercontent.com/wiki/KissUltra/wiki/downloads/ULTRA_FONTS_B45.zip)
-Just copy content of the DJI_FTW folder to SD card on your googles and you will be able to use EXTENDED and TRANSPARENT 
+and copy content of the DJI_FTW folder to SD card on your googles and you will be able to use EXTENDED and TRANSPARENT 
 fonts (Configuration in ULTRA SETUP menu)
 
 Steps to run the exploit are here:
