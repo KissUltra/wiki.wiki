@@ -80,6 +80,11 @@ The rooting step for the goggles was successful, but I can't do anything after r
 There is a known issue (as of late July, 2022) where the root step can appear to be successful but some aspect of it does not let you do things with root privileges. You can try running the margarine exploit instead, after which you should be unblocked from doing root-y things.
 This has another prerequisite of node.js: https://nodejs.org/
 
+**Fonts**
+[Download fonts](https://raw.githubusercontent.com/wiki/KissUltra/wiki/downloads/ULTRA_FONTS_B45.zip)
+Just copy content of the DJI_FTW folder to SD card on your googles and you will be able to use EXTENDED and TRANSPARENT 
+fonts (Configuration in ULTRA SETUP menu)
+
 Steps to run the exploit are here:
 https://github.com/fpv-wtf/margerine#tldr
 
