@@ -34,8 +34,8 @@ to RTH code later on, so you wont stress your battery too much during RTH.
 ## Receiver center point
 
 Some receivers have no means to trim the channels (like DJI remote). This new feature allows you to set center point of your RPY
-channels to certain value. There is also small calibrate tool on the data output page that calculates center for you. For 
-most pilots its really not needed, and if its set to default 1500 - nothing will change ;)
+channels to certain value. There is also calibration button available on the data output page that calculates center for you. For 
+most pilots its really not needed, and if its set to default 1500 - nothing will change ;) 
 
 
 
