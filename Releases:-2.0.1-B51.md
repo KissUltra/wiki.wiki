@@ -1,6 +1,6 @@
 # FW 2.0.1-B51
 
-## Adaptive Filter Changes
+## Adaptive filter changes
 
 I think coolest feature of this release is adding motor rpm information to the adaptive filter code.
 Motor RPMs will be taken from DSHOT Telemetry if its available (don't confuse it with BeDirectional DSHOT, its not the same thing!).
