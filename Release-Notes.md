@@ -11,6 +11,8 @@
 - Removed ESC Telemetry/VTX combined option from serial port configuration
 - Fixed duration error in the statistic on experimental mode
 
+[More info](https://github.com/KissUltra/wiki/wiki/Releases:-2.0.1-B51)<br />
+
 #### 2.0.1-B50 (Latest)
 
 - Open bottle of Champagne (live stream) :)
