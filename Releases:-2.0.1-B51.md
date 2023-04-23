@@ -18,7 +18,7 @@ As cherry on top, you will be able to see BlHeli ESC info in ULTRA OSD and GUI :
 Known bugs: On some BlHelis, you will loose telemetry feed after entering ESC flasher page. Its a BlHeli bug on ATxxx cpus,
 and it was fixed (Thank you sskaug) and will be soon released. That was fun to find :)
 
-## Voltage/Current Sensors
+## Voltage/Current sensors
 
 You may ask, what about "serial 5 has to be disabled" before to get analog current on BlHeli? Well, There is a solution for this too.
 From B51 FW you can select individually voltage and current sensor sources. If you select FC Sensor - data will be taken from
