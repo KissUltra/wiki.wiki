@@ -1,6 +1,7 @@
 #### 2.0.1-B52 (Upcoming)
 
-#### 2.0.1-B51
+#### 2.0.1-B51 (Latest)
+
 - Added DSHOT telemetry motor rpm info calculation to adaptive filter logic :) Works with _ALL_ ESCS.
 - Added separate sensors source for Voltage and Current
 - Added different battery types (Lipo, HV and Li-ion)
@@ -13,7 +14,7 @@
 
 [More info](https://github.com/KissUltra/wiki/wiki/Releases:-2.0.1-B51)<br />
 
-#### 2.0.1-B50 (Latest)
+#### 2.0.1-B50
 
 - Open bottle of Champagne (live stream) :)
 - Added DJI O3 HD OSD support
