@@ -3,7 +3,7 @@
 ## Adaptive filter changes
 
 I think coolest feature of this release is adding motor rpm information to the adaptive filter code.
-Motor RPMs will be taken from DSHOT Telemetry if its available (don't confuse it with BeDirectional DSHOT, its not the same thing!).
+Motor RPMs will be taken from DSHOT Telemetry if its available (don't confuse it with BiDirectional DSHOT, its not the same thing!).
 To enable telemetry, you (unfortunately) have to connect esc telemetry wire and set Serial 5 port function to ESC Telem/One Wire. 
 In theory it should work on ANY DSHOT capable ESC, but some rare BlHeli ESCs just don't have that wire (Some HW ESC i think).
 
