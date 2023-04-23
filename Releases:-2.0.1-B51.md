@@ -10,7 +10,7 @@ In theory it should work on ANY DSHOT capable ESC, but some rare BlHeli ESCs jus
 Don't worry, if you don't wanna put telemetry wire back to your quad, ultra will just skip this addition automatically. But it is
 highly beneficial to have it anyways. You can check if you have RPM information on data output page graphs in the GUI.
 
-Having this addition allows some pilots even have LPF filter(s) OFF levels without any bad behaviour, and even flies better
+Having this addition allows some pilots even have LPF filter(s) turned off, without any bad behaviour, and even flies better
 on less then perfect props :) But its up to you to try of course. 
 
 As cherry on top, you will be able to see BlHeli ESC info in ULTRA OSD and GUI :)
