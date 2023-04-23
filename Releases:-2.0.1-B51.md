@@ -2,27 +2,27 @@
 
 ## Adaptive Filter Changes
 
-I think most fancy feature to this release is added motor rpm information to the adaptive filter math.
-Motor RPMs will be taken from DSHOT Telemetry if its present (don't confuse it with BeDirectional DSHOT, its not the same thing!).
-To enable telemetry, you (unfortunately) have to connect esc telemetry wire and set Serial 5 port function and ESC Telem/One Wire. 
+I think coolest feature of this release is adding motor rpm information to the adaptive filter code.
+Motor RPMs will be taken from DSHOT Telemetry if its available (don't confuse it with BeDirectional DSHOT, its not the same thing!).
+To enable telemetry, you (unfortunately) have to connect esc telemetry wire and set Serial 5 port function to ESC Telem/One Wire. 
 In theory it should work on ANY DSHOT capable ESC, but some rare BlHeli ESCs just don't have that wire (Some HW ESC i think).
 
 Don't worry, if you don't wanna put telemetry wire back to your quad, ultra will just skip this addition automatically. But it is
-highly beneficial to do so. You can check if you have RPM information in data output graphs.
+highly beneficial to have it anyways. You can check if you have RPM information on data output page graphs in the GUI.
 
-Having this addition allows some pilots even lower LPF filter levels without any bad side effect, and even flies better
+Having this addition allows some pilots even lower LPF filter levels without any bad behaviour, and even flies better
 on less then perfect props :)
 
-As a side effect, you will be able to see esc info in ULTRA OSD and GUI :)
+As cherry on top, you will be able to see BlHeli ESC info in ULTRA OSD and GUI :)
 
 Known bugs: On some BlHelis, you will loose telemetry feed after entering ESC flasher page. Its a BlHeli bug on ATxxx cpus,
 and it was fixed (Thank you sskaug) and will be soon released. That was fun to find :)
 
 ## Voltage/Current Sensors
 
-You may ask, what about serial 5 hast be be disabled before to get analog current? Well, There is a solution for that too.
-From B51 FW you can select individually voltage and current sources. If you select FC Sensor - data will be taken from
-analog sensors of the FC. If you select ESC Telemetry - data will be taken from DSHOT telemetry. Extra step, but makes things 
+You may ask, what about "serial 5 has to be disabled" before to get analog current on BlHeli? Well, There is a solution for this too.
+From B51 FW you can select individually voltage and current sensor sources. If you select FC Sensor - data will be taken from
+analog sensors on the FC. If you select ESC Telemetry - data will be taken from DSHOT telemetry. Its an extra step, but makes things 
 way more cleaner and logical. So, NO MORE SERIAL 5 HACK needed. 
 
 ## Battery types
