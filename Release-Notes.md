@@ -1,4 +1,5 @@
 #### 2.0.1-B52 (Upcoming)
+- Fixed gps sensor visibility in UBX mode (Thank you meatservo)
 
 #### 2.0.1-B51 (Latest)
 
