@@ -1,5 +1,6 @@
 #### 2.0.1-B52 (Upcoming)
-- Fixed gps sensor visibility in UBX mode (Thank you meatservo)
+- Fixed GPS sensors invisibility before fix in UBX mode (Thank you meatservo)
+- Fixed small bug in blackbox code
 
 #### 2.0.1-B51 (Latest)
 
