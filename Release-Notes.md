@@ -1,4 +1,7 @@
 #### 2.0.1-B52 (Upcoming)
+- Added new level mode code.
+- Improved RTH code on experimental pid controller
+- Added crossfire protocol selection (v2/v2+v3)
 - Fixed GPS sensors invisibility before fix in UBX mode (Thank you meatservo)
 - Fixed small bug in blackbox code
 
