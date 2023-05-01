@@ -1,7 +1,7 @@
 #### 2.0.1-B52 (Upcoming)
 - Added new level mode code
 - Added Soft Arm for level mode
-- Added messages for Level mode on and off
+- Added on and off messages for level mode 
 - Added crossfire protocol selection (v2/v2+v3)
 - Improved RTH code on experimental pid controller
 - Fixed GPS sensors invisibility before fix in UBX mode (Thank you meatservo)
