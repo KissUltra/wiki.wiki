@@ -7,6 +7,7 @@
 - Fixed GPS sensors invisibility before fix in UBX mode (Thank you meatservo)
 - Fixed bug in blackbox logger code
 - Fixed bug when motor test keeps running when usb cable accidentally unplugged. (Thank you colzilla)
+- Fixed annoying artifact on right edge on some dvrs.
 
 #### 2.0.1-B51 (Latest)
 
