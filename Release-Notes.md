@@ -5,7 +5,8 @@
 - Added crossfire protocol selection (v2/v2+v3)
 - Changed RTH code on experimental pid controller
 - Fixed GPS sensors invisibility before fix in UBX mode (Thank you meatservo)
-- Fixed minor bug in blackbox logger code
+- Fixed bug in blackbox logger code
+- Fixed bug when motor test still running when usb cable accidentally unplugged. (Thank you colzilla)
 
 #### 2.0.1-B51 (Latest)
 
