@@ -3,7 +3,7 @@
 - Added Soft Arm for level mode
 - Added on and off messages for level mode 
 - Added crossfire protocol selection (v2/v2+v3)
-- Changed RTH code on experimental pid controller
+- Improved RTH code on experimental pid controller
 - Improved DSHOT code (DS2400) 
 - Fixed GPS sensors invisibility before fix in UBX mode (Thank you meatservo)
 - Fixed bug in blackbox logger code
