@@ -1,4 +1,6 @@
-#### 2.0.1-B52 (Upcoming)
+#### 2.0.1-B53 (Upcoming)
+
+#### 2.0.1-B52 (Latest)
 - Added new level mode code
 - Added Soft Arm for level mode
 - Added on and off messages for level mode 
@@ -10,7 +12,9 @@
 - Fixed bug when motor test keeps running when usb cable accidentally unplugged. (Thank you colzilla)
 - Fixed annoying artefact on right edge on some analog dvrs.
 
-#### 2.0.1-B51 (Latest)
+[More info](https://github.com/KissUltra/wiki/wiki/Releases:-2.0.1-B52)<br />
+
+#### 2.0.1-B51 
 
 - Added DSHOT telemetry motor rpm info calculation to adaptive filter logic :) Works with _ALL_ ESCS.
 - Added separate sensors source for Voltage and Current
