@@ -5,6 +5,12 @@ you might regret later :)
 ### FAQ
 
 ***
+Q: **How to use BLHELI esc in B52 FW and later?**
+
+A: Connect your telemetry wire! On advanced configuration: Set serial 5 to ESC telemetry/One wire. Set voltage source and current source
+to FC Sensor. Thats it! You have voltage and current. Don't forget to calibrate your current sensor.
+
+***
 Q: **Which ESC can i use with ULTRA?**
 
 A: Pretty much any recent ESC will work. For maximum performance, we recommend ESC with support of DShot2400. Kiss ESC, Any BlHELI32 esc on F0, F3 and F4 chips (that marked DShot1200 max) will work just fine. Fettec works too but using OneWire is NOT recommended. All mentioned above ESCs support ESC passthrough on ultra for ease of configuration. ESC also (partially) can be configured from the GUI or OSD.
