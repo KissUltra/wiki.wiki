@@ -9,4 +9,4 @@ KISS Ultra flight controllers from BLHeli32 ESCs, but the data returned from eac
 | Holybro | Tekko f4 metal 4in1 65amp | 1422 |
 | Aikon | RaceDragon 32bit 45amp | 1898 |
 | Diatone | Mamba F55_128K | 800 |
-| Foxeer | Reaper | 640 |
+| Foxeer | Reaper 65A | 640 |
