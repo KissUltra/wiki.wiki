@@ -44,3 +44,4 @@ Tips and tricks<br />
 [BLHeli32 Settings](https://github.com/KissUltra/wiki/wiki/BLHeli32-Settings)<br />
 [Knob Emulation](https://github.com/KissUltra/wiki/wiki/Knob-Emulation)<br />
 
+[Foxeer Reaper VTX]((https://github.com/KissUltra/wiki/wiki/Foxeer-Reaper-VTX)<br />
