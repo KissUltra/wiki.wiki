@@ -5,6 +5,11 @@ you might regret later :)
 ### FAQ
 
 ***
+Q: **I am using Foxeer Reaper VTX, but it seems doesn't produce 2.5w output and image is noisy**
+
+A: Check VTX FAQ for solutions: [Foxeer Reaper VTX](https://github.com/KissUltra/wiki/wiki/Foxeer-Reaper-VTX)<br />
+
+***
 Q: **How to use BLHELI esc in B52 FW and later?**
 
 A: Connect your telemetry wire! On advanced configuration: Set serial 5 to ESC telemetry/One wire. Set voltage source and current source
