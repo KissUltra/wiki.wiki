@@ -13,3 +13,5 @@ A: The Foxeer Reaper Extreme works with IRC Tramp protocol. Somehow, Foxeer impl
 Q: **I am using a Foxeer Reaper Extreme VTX. I have followed all the suggestions how to connect an analog VTX and camera to the Ultra FCFC, but am not able to get clean FPV video feed. Is there something else I can do to improve it?**
 
 A: The connector of the Foxeer Reaper Extreme has 2 ground (GND) wires. They are separate ground wires for video and power circuits. They MUST both be connected to a common ground to get clean video feed.
+
+Thank you EbrFpv!
