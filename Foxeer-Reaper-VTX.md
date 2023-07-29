@@ -14,4 +14,4 @@ Q: **I am using a Foxeer Reaper Extreme VTX. I have followed all the suggestions
 
 A: The connector of the Foxeer Reaper Extreme has 2 ground (GND) wires. They are separate ground wires for video and power circuits. They MUST both be connected to a common ground to get clean video feed.
 
-Thank you EbrFpv!
+Thank you EbrFPV!
