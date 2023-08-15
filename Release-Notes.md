@@ -1,4 +1,8 @@
 #### 2.0.1-B53 (Upcoming)
+- Added setpoint to the log
+- Added battery cell count config (auto default)
+- Fixed BB log to work with latest BB explorer (3.6)
+- Fixed bug when home point was reset after rearm
 
 #### 2.0.1-B52 (Latest)
 - Added new level mode code
