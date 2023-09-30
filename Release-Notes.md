@@ -2,6 +2,7 @@
 - Added setpoint to the log
 - Added battery cell count config (auto default)
 - Added "Return Home!" alarm when point of no return reached.
+- Added 5 seconds delay between disarming and HD going to low power mode. (thank you DaruFPV)
 - Fixed BB log to work with latest BB explorer (3.6)
 - Fixed bug when home point was reset after rearm
 
