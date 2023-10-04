@@ -5,6 +5,7 @@
 - Added 5 seconds delay between disarming and HD going to low power mode. (thank you DaruFPV)
 - Fixed BB log to work with latest BB explorer (3.6)
 - Fixed bug when home point was reset after rearm
+- Fixed Fettec esc passthrough code (at least works in web gui of FT :)
 
 #### 2.0.1-B52 (Latest)
 - Added new level mode code
