@@ -1,4 +1,4 @@
-#### 2.0.1-B53 (Upcoming)
+#### 2.0.1-B53 (Latest)
 - Added setpoint to the log
 - Added battery cell count config (auto default)
 - Added "Total distance" sensor.
@@ -8,7 +8,7 @@
 - Fixed bug when home point was reset after rearm
 - Rewritten fettec esc passthrough (old) code (at least works in web gui of FT :)
 
-#### 2.0.1-B52 (Latest)
+#### 2.0.1-B52
 - Added new level mode code
 - Added Soft Arm for level mode
 - Added on and off messages for level mode 
