@@ -1,3 +1,5 @@
+#### 2.0.1-B54 (Upcoming)
+
 #### 2.0.1-B53 (Latest)
 - Added setpoint to the log
 - Added battery cell count config (auto default)
