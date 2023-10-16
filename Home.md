@@ -5,7 +5,7 @@ you might regret later :)
 ### FAQ
 
 ***
-Q: **What esc motor layouts are supported?**
+Q: **What ESC motor layout Ultra supports?**
 
 A: Ultra supports standard kiss esc motor layouts, and Betaflight/BLHeli32 motor layout. If you have BLHeli32 ESC,
 please use motor layouts prefixed with BF. Ultra will remap motors right way for you. If not sure, consider using
