@@ -1,4 +1,5 @@
 #### 2.0.1-B54 (Upcoming)
+- Changed RTH ascend throttle logic
 
 #### 2.0.1-B53 (Latest)
 - Added setpoint to the log
