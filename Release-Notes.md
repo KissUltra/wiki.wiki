@@ -1,5 +1,7 @@
 #### 2.0.1-B54 (Upcoming)
 - Changed RTH ascend throttle logic
+- Added configurable MSP Disarm Delay (default 5 seconds)
+- Fixed MSP disarm Delay bug on O3 systems.
 
 #### 2.0.1-B53 (Latest)
 - Added setpoint to the log
