@@ -1,5 +1,7 @@
 #### 2.0.1-B54 (Upcoming)
 - Changed RTH ascend throttle logic
+- Changed PID controller
+- Added configurable pid boost for fast throttle movements
 - Added configurable MSP Disarm Delay (default 5 seconds)
 - Added configurable RPM Assistance
 - Fixed MSP disarm Delay bug on O3 systems.
