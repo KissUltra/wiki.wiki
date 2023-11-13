@@ -1,4 +1,7 @@
-#### 2.0.1-B54 (Upcoming)
+#### 2.0.1-B55 (Upcoming)
+- TODO: Disable osd entry in turtle mode
+
+#### 2.0.1-B54 (Latest)
 - Changed RTH ascend throttle logic
 - Changed PID controller
 - Added configurable pid boost for fast throttle movements
@@ -6,7 +9,7 @@
 - Added configurable RPM Assistance
 - Fixed MSP disarm Delay bug on O3 systems.
 
-#### 2.0.1-B53 (Latest)
+#### 2.0.1-B53
 - Added setpoint to the log
 - Added battery cell count config (auto default)
 - Added "Total distance" sensor.
