@@ -1,5 +1,5 @@
 #### 2.0.1-B55 (Upcoming)
-- TODO: Disable osd entry in turtle mode
+- Disable ultra osd when turtle mode engaged
 
 #### 2.0.1-B54 (Latest)
 - Changed RTH ascend throttle logic
