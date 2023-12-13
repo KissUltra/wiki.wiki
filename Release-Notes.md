@@ -1,6 +1,6 @@
 #### 2.0.1-B55 (Upcoming)
 - Fixes for turtle mode and ultra osd interaction
-- Force extended/transparent fonts on HD0/WTF setups. On WS it is still configurable (till they release new vesrion).
+- Force extended/transparent fonts on HD0/WTF setups. On WS it is still configurable (till they release new version).
 
 #### 2.0.1-B54 (Latest)
 - Changed RTH ascend throttle logic
