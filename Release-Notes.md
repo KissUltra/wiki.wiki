@@ -1,7 +1,7 @@
 #### 2.0.1-B55 (Upcoming)
-- Fixes for turtle mode and ultra osd interaction
+- Fixed turtle mode and ultra osd interaction.
 - Fixed turtle mode reliability when set on 'medium' switch.
-- Fixed configuring esc from wizard with not set voltage sensor.
+- Fixed configuring esc from wizard without previously configured voltage sensor source.
 - Force extended/transparent fonts on HD0/WTF setups. On WS it is still configurable (till they release new version).
 
 #### 2.0.1-B54 (Latest)
