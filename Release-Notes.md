@@ -1,4 +1,5 @@
 #### 2.0.1-B55 (Upcoming)
+- Added sensor name to sensor editor screen.
 - Fixed turtle mode and ultra osd interaction.
 - Fixed turtle mode reliability when set on 'medium' switch.
 - Fixed configuring esc from wizard without previously configured voltage sensor source.
