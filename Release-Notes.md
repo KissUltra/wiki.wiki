@@ -1,4 +1,5 @@
 #### 2.0.1-B55 (Upcoming)
+- Changed YAW pid control
 - Added sensor name to sensor editor screen.
 - Fixed turtle mode and ultra osd interaction.
 - Fixed turtle mode reliability when set on 'medium' switch.
