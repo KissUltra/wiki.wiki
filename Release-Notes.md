@@ -1,4 +1,4 @@
-#### 2.0.1-B55 (Upcoming)
+#### 2.0.1-B55 (Latest)
 - Changed YAW pid control
 - Added sensor name to sensor editor screen.
 - Fixed turtle mode and ultra osd interaction.
@@ -6,7 +6,7 @@
 - Fixed configuring esc from wizard without previously configured voltage sensor source.
 - Force extended/transparent fonts on HD0/WTF setups. On WS it is still configurable (till they release new version).
 
-#### 2.0.1-B54 (Latest)
+#### 2.0.1-B54
 - Changed RTH ascend throttle logic
 - Changed PID controller
 - Added configurable pid boost for fast throttle movements
