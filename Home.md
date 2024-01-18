@@ -5,7 +5,7 @@ you might regret later :)
 ### FAQ
 
 ***
-Q: **I user ERLS and have weird glitches. Whats should i do?**
+Q: **I use ERLS and have weird glitches ticks etc during flight. Whats should i do?**
 
 A: Ultra uses _STANDARD_ for crossfire baud rate of 400000 baud. Please change your receiver baud rate in
 ERLS web configurator to be 400000 baud.<br />
