@@ -1,5 +1,6 @@
 #### 2.0.1-B56 (Upcoming)
 - Added receiver CRC error count to statistics.
+- Fixed bug in statistics if quad was armed more then 16 times in one session. 
 
 #### 2.0.1-B55 (Latest)
 - Changed YAW pid control
