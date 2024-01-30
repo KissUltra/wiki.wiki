@@ -5,6 +5,7 @@
 - Cleaned up Ultra setup tool to hide analog pages in HD. Keeping it tide!
 - Cleaned up FC setup tool to hide analog pages in HD. Keeping it tide!
 - Changed crossfire baud rate to 416666. Thank you ERLS for proudly being wrong. ;)
+- GUI improvements
 
 #### 2.0.1-B55 (Latest)
 - Changed YAW pid control
