@@ -11,7 +11,7 @@
 - GUI improvements (v3.1.3)
 - - Added hint for a new version availability
 - - Disabled accel calibration during motor test
-- - Added recommended settings for different ultras
+- - Added recommended settings for Uv1 and Uv2
 - - Added warnings after restoring of backups
 - - Cleaned up serial port configuration
 
