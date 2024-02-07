@@ -8,7 +8,7 @@
 - Cleaned up Ultra setup tool to hide analog pages in HD. Keeping it tide!
 - Cleaned up FC setup tool to hide analog pages in HD. Keeping it tide!
 - Changed serial port configuration in the OSD and GUI
-- GUI improvements
+- GUI improvements (v3.1.3)
 - - Added hint for a new version availability
 - - Disabled accel calibration during motor test
 - - Added recommended settings for different ultras
