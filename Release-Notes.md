@@ -1,7 +1,8 @@
 #### 2.0.1-B56 (Upcoming)
 - Added receiver CRC error count to statistics.
-- Added ERLS receiver detection and changing speed to 420000 baud
-- Changed crossfire baud rate to 416666. Thank you ERLS for proudly being wrong. ;)
+- Added ELRS receiver detection and changing speed to 420000 baud
+- Changed crossfire baud rate to 416666. Thank you ELRS for proudly being wrong. ;)
+- Removed crossfire tool from OSD when ELRS is used 
 - Fixed bug in statistics if quad was armed more then 16 times in one session. 
 - Removed cinematic frame from OSD
 - Cleaned up Ultra setup tool to hide analog pages in HD. Keeping it tide!
