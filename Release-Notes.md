@@ -9,11 +9,11 @@
 - Cleaned up FC setup tool to hide analog pages in HD. Keeping it tide!
 - Changed serial port configuration in the OSD and GUI
 - GUI improvements
--   Added hint for a new version availability
--   Disabled accel calibration during motor test
--   Added recommended settings for different ultras
--   Added warnings after restoring of backups
--   Cleaned up serial port configuration
+- - Added hint for a new version availability
+- - Disabled accel calibration during motor test
+- - Added recommended settings for different ultras
+- - Added warnings after restoring of backups
+- - Cleaned up serial port configuration
 
 #### 2.0.1-B55 (Latest)
 - Changed YAW pid control
