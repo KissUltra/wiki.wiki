@@ -2,12 +2,12 @@
 - ***PLEASE CHANGE YOUR ELRS RECEIVER BAUD RATE BACK TO STOCK VALUE (420000 baud)!!!***
 - Added receiver CRC error count to statistics.
 - Added ELRS receiver ***AUTO*** detection.
-- Removed crossfire tool from OSD when ELRS is detected 
+- Removed crossfire tool from OSD when ELRS is detected.
 - Fixed bug in statistics if quad was armed more then 16 times in one session. 
-- Removed cinematic frame from OSD
+- Removed cinematic frame from OSD.
 - Cleaned up Ultra setup tool to hide analog pages in HD. Keeping it tide!
 - Cleaned up FC setup tool to hide analog pages in HD. Keeping it tide!
-- Changed serial port configuration in the OSD
+- Changed serial port configuration in the OSD.
 - GUI improvements (v3.1.3)
   - Added hint for a new version availability
   - Disabled accel calibration during motor test
