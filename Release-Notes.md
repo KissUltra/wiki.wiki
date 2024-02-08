@@ -1,5 +1,5 @@
 #### 2.0.1-B56 (Upcoming)
-- ***PLEASE CHANGE YOUR ERLS RECEIVER BAUD RATE BACK TO STOCK VALUE (420000 baud)!!!***
+- ***PLEASE CHANGE YOUR ELRS RECEIVER BAUD RATE BACK TO STOCK VALUE (420000 baud)!!!***
 - Added receiver CRC error count to statistics.
 - Added ELRS receiver ***AUTO*** detection.
 - Removed crossfire tool from OSD when ELRS is detected 
