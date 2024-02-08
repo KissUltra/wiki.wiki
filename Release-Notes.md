@@ -14,6 +14,7 @@
   - Added recommended settings for Uv1 and Uv2
   - Added warnings after restoring of backups
   - Cleaned up serial port configuration
+  - Improved flashing stability on Windows
 
 #### 2.0.1-B55 (Latest)
 - Changed YAW pid control
