@@ -1,4 +1,4 @@
-#### 2.0.1-B56 (Upcoming)
+#### 2.0.1-B56 (Latest)
 - ***PLEASE CHANGE YOUR ELRS RECEIVER BAUD RATE BACK TO STOCK VALUE (420000 baud)!!!***
 - Added receiver CRC error count to statistics.
 - Added ELRS receiver ***AUTO*** detection.
@@ -17,7 +17,7 @@
   - Cleaned up serial port configuration
   - Improved flashing stability on Windows
 
-#### 2.0.1-B55 (Latest)
+#### 2.0.1-B55
 - Changed YAW pid control
 - Added sensor name to sensor editor screen.
 - Fixed turtle mode and ultra osd interaction.
