@@ -443,7 +443,7 @@ Big Thanks to Art1k and abachubbera for testing sharkbyte and dji code!!!
 
 #### 2.0.0-B03
 
-No idea what was there :)
+- No idea what was there :)
 
 #### 2.0.0 
 
