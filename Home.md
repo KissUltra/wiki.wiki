@@ -5,16 +5,6 @@ you might regret later :)
 ### FAQ
 
 ***
-Q: **I use ERLS and have weird glitches ticks etc during flight. Whats should i do?**
-
-A: Ultra uses _STANDARD_ for crossfire baud rate of 400000 baud. ** FOR NOW ** Please change your receiver baud rate in
-ERLS web configurator to be 400000 baud.<br />
-<br />
-From version B56 you will use stock baudrate 420000 (yes, you will have to set it back)
-
-
-
-***
 Q: **What ESC motor layout Ultra supports?**
 
 A: Ultra supports standard kiss esc motor layout, and Betaflight/BLHeli32 motor layout. If you have BLHeli32 ESC,
