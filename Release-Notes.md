@@ -1,5 +1,6 @@
 #### 2.0.1-B57 (Upcoming)
 - Added Tracer detection. Just to be consistent. :) 
+- Fixed transitition from analog osd to hd and back in the gui.
 
 #### 2.0.1-B56 (Latest)
 - ***PLEASE CHANGE YOUR ELRS RECEIVER BAUD RATE BACK TO STOCK VALUE (420000 baud)!!!***
