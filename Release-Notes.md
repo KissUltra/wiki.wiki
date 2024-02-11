@@ -1,5 +1,5 @@
 #### 2.0.1-B57 (Upcoming)
-- TBD
+- Added Tracer detection. Just to be consistent. :) 
 
 #### 2.0.1-B56 (Latest)
 - ***PLEASE CHANGE YOUR ELRS RECEIVER BAUD RATE BACK TO STOCK VALUE (420000 baud)!!!***
