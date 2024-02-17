@@ -1,6 +1,9 @@
 #### 2.0.1-B57 (Upcoming)
 - Added Tracer detection. Just to be consistent. :) 
 - Fixed transition from analog osd to hd and back in the gui.
+- Fixed crossfire power level 50mw (protocol revision 10).
+- Fixed RSSI showing 100% without transmitter powered.
+- Fixed showing gps data on gui data output page without a fix.
 
 #### 2.0.1-B56 (Latest)
 - ***PLEASE CHANGE YOUR ELRS RECEIVER BAUD RATE BACK TO STOCK VALUE (420000 baud)!!!***
