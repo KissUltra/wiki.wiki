@@ -1,6 +1,6 @@
 #### 2.0.1-B57 (Upcoming)
 - Added Tracer detection. Just to be consistent. :) 
-- Added Galileo GPS support.
+- Improved GPS code.
 - Added UBX protocol data to GPS Test.
 - Fixed transition from analog osd to hd and back in the gui.
 - Fixed crossfire power level 50mw (protocol revision 10).
