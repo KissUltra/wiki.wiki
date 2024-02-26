@@ -7,7 +7,7 @@ click on context icon (next to back button) will open sensor visibility menu.
 
 There are 2 modes in the editor... When you open editor, you will end up in "browser" mode. You can use
 **UP**, **DOWN**, **LEFT**, **RIGHT** to select sensor you want to change. When sensor is selected, you
-can switch to "move" mode by clicking **SELECT**. 
+can switch to "move" mode by clicking **SELECT**. You can also move sensors around with your mouse.
 
 <img src="https://raw.githubusercontent.com/wiki/KissUltra/wiki/images/osd-editor-2.png" alt="OSD editor browse mode" width="400">
 
