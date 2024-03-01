@@ -5,7 +5,7 @@ Hardware <br />
 
 [Ultra Info](https://github.com/KissUltra/wiki/wiki/Hardware:-FCFC-Ultra)<br />
 [Ultra v1 Wiring Diagram](https://raw.githubusercontent.com/wiki/KissUltra/wiki/images/KISS_ULTRA_Flight-Controller_Anschlussplan_Wiringplan.png)<br />
-[Ultra Mini v1 Wiring Diagram](https://media.discordapp.net/attachments/927624136518406154/981935615727771688/Kiss_Ultra_Mini_Wiring_Diagram_v.3.jpg)<br />
+[Ultra Mini v1 Wiring Diagram](https://raw.githubusercontent.com/wiki/KissUltra/wiki/images/Kiss_Ultra_Mini_Wiring_Diagram_v.3.jpg)<br />
 
 [Ultra v2 Wiring Diagram](https://raw.githubusercontent.com/wiki/KissUltra/wiki/images/KISS_ULTRA2_Flight-Controller.png)<br />
 [Ultra Mini v2 Wiring Diagram](https://raw.githubusercontent.com/wiki/KissUltra/wiki/images/mini_v2_pinout.png)<br />
