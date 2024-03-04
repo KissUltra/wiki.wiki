@@ -1,4 +1,6 @@
-#### 2.0.1-B57 (Upcoming)
+#### 2.0.1-B58 (Upcoming)
+
+#### 2.0.1-B57 (Latest)
 - Added Tracer detection. Just to be consistent. :) 
 - Improved GPS code.
 - Improved adaptive filter.
@@ -9,7 +11,7 @@
 - GUI improvements (v3.1.4)
   - Fixed showing gps data on gui data output page without a fix.
 
-#### 2.0.1-B56 (Latest)
+#### 2.0.1-B56
 - ***PLEASE CHANGE YOUR ELRS RECEIVER BAUD RATE BACK TO STOCK VALUE (420000 baud)!!!***
 - Added receiver CRC error count to statistics.
 - Added ELRS receiver ***AUTO*** detection.
