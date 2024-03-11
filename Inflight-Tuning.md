@@ -23,6 +23,8 @@ From version B41, you can tune more parameters in flight (27 to be precise). You
 in Ultra SETUP page. By default, to avoid clutter and make it simplier - only PIDS will be enabled. From version B48 you have extra
 flight performance parameters to tune.
 
+Version B58 also adds PID gains where you can change P and D at the same time, keeping its balance.
+
 <img src="https://raw.githubusercontent.com/wiki/KissUltra/wiki/images/ift.png" alt="ift.png" width="400">
 
 During flight, if you want to adjust any PID parameter, you just activate the Tuning selector switch.
