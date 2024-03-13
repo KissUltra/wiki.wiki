@@ -1,6 +1,7 @@
 #### 2.0.1-B58 (Upcoming)
 - Added battery selector tool for HD OSD.
 - Added P/D gain category for inflight tuning.
+- Added extra safeties for level mode and first arming.
 
 #### 2.0.1-B57 (Latest)
 - Added Tracer detection. Just to be consistent. :) 
