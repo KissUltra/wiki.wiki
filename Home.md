@@ -5,6 +5,14 @@ you might regret later :)
 ### FAQ
 
 ***
+Q: **Can i select presets from OSD?**
+
+A: Yes. On PIDS page of osd hold SELECT for 2 seconds.
+ <br />
+
+
+
+***
 Q: **What ESC motor layout Ultra supports?**
 
 A: Ultra supports standard kiss esc motor layout, and Betaflight/BLHeli32 motor layout. If you have BLHeli32 ESC,
