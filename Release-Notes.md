@@ -1,12 +1,13 @@
-#### 2.0.1-B58 (Upcoming)
-- Improved adaptive filter.
+#### 2.0.1-B59 (Upcoming)
+
+#### 2.0.1-B58 (Latest)
+- Even more improved adaptive filter ;)
 - Added battery selector tool for HD OSD.
 - Added P/D gain category to inflight tuning.
 - Added extra safeties for first arming.
-- Changed buzzer logic on blheli esc.
+- Changed buzzer logic on blheli32.
 
-
-#### 2.0.1-B57 (Latest)
+#### 2.0.1-B57
 - Added Tracer detection. Just to be consistent. :) 
 - Improved GPS code.
 - Improved adaptive filter.
