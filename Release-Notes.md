@@ -5,6 +5,7 @@
 - Added extra safeties for level mode and first arming.
 - Changed buzzer logic on blheli esc.
 
+
 #### 2.0.1-B57 (Latest)
 - Added Tracer detection. Just to be consistent. :) 
 - Improved GPS code.
