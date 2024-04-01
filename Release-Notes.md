@@ -1,9 +1,4 @@
 #### 2.0.1-B59 (Upcoming)
-- Added GOD mode
-- Added ignoring gravity PID
-- Added unlimited lipo capacity
-- Added unlimited video range
-- Happy fools day guys!
 
 #### 2.0.1-B58 (Latest)
 - Even more improved adaptive filter ;)
