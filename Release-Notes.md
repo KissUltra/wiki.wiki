@@ -1,4 +1,7 @@
 #### 2.0.1-B59 (Upcoming)
+- Improved level mode
+- Improved RTH
+- Fixed bug with level mode switch in RTH (Thank you kostanye)
 
 #### 2.0.1-B58 (Latest)
 - Even more improved adaptive filter ;)
