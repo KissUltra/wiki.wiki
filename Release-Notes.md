@@ -1,5 +1,5 @@
 #### 2.0.1-B59 (Upcoming)
-- Improved level mode
+- Improved level mode (please set MKP=150 in OSD. FC Config / Advanced settings.
 - Improved RTH
 - Fixed bug with level mode switch in RTH (Thank you Kostanye)
 - Fixed UI bug in voltage offset editor (Thank you Alin)
