@@ -10,11 +10,10 @@ Hardware <br />
 [Ultra v2 Wiring Diagram](https://raw.githubusercontent.com/wiki/KissUltra/wiki/images/KISS_ULTRA2_Flight-Controller.png)<br />
 [Ultra Mini v2 Wiring Diagram](https://raw.githubusercontent.com/wiki/KissUltra/wiki/images/mini_v2_pinout.png)<br />
 
-[Ultra Best Mounting](https://raw.githubusercontent.com/wiki/KissUltra/wiki/images/ultra_mount.png)<br />
-
 [Ultra PDB](https://github.com/KissUltra/wiki/wiki/Hardware:-Ultra-PDB)<br />
 
 [Wiring Tips](https://github.com/KissUltra/wiki/wiki/Hardware:-Wiring-Tips)<br />
+[Mounting Tips](https://raw.githubusercontent.com/wiki/KissUltra/wiki/images/ultra_mount.png)<br />
 [Motor Pads](https://github.com/KissUltra/wiki/wiki/Hardware:-Motor-Pads)<br />
 [Camera Control](https://github.com/KissUltra/wiki/wiki/Hardware:-Camera-Control)<br />
 
