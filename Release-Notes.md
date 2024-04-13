@@ -1,10 +1,12 @@
-#### 2.0.1-B59 (Upcoming)
+#### 2.0.1-B60 (Upcoming)
+
+#### 2.0.1-B59 (Latest)
 - Improved level mode (please set MKP=150 in OSD. FC Config / Advanced settings.
 - Improved RTH
 - Fixed bug with level mode switch in RTH (Thank you Kostanye)
 - Fixed UI bug in voltage offset editor (Thank you Alin)
 
-#### 2.0.1-B58 (Latest)
+#### 2.0.1-B58
 - Even more improved adaptive filter ;)
 - Added battery selector tool for HD OSD.
 - Added P/D gain category to inflight tuning.
