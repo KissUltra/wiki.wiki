@@ -2,6 +2,8 @@ The pages here contain information on how to use the different models of the KIS
 You can find frequently asked questions and answers below. Please read it carefully before doing something
 you might regret later :)
 
+### ALWAYS CHECK AND ACTIVATE YOUR ULTRA BEFORE SOLDERING! 
+
 ### FAQ
 
 ***
