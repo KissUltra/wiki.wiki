@@ -1,4 +1,6 @@
 #### 2.0.1-B60 (Upcoming)
+- Fixed 3D model rotation
+- Added channel order selector (TAER, AETR)
 
 #### 2.0.1-B59 (Latest)
 - Improved level mode (please set MKP=150 in OSD. FC Config / Advanced settings.
