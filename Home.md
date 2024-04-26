@@ -84,11 +84,12 @@ A: On ULTRA v2 you certainly can. On ULTRA v1 - big no. It will fry 5v bec in ce
 Q: **How do i setup my radio for ULTRA?**
 
 A: Radio MUST be configured with TAER channel order. Trim your channels ON the radio till you see 1500 in the data output page
-of the GUI. It is recommended to have separate model on the radio for Ultra (or any other KISS FC). The reciever must be set to "No pulses" or "No signal" when failsafe happens. You may consider adding some Deadband on the GUI.
+of the GUI. It is recommended to have separate model on the radio for Ultra (or any other KISS FC). The reciever must be set to "No pulses" or "No signal" when failsafe happens. You may consider adding some Deadband on the GUI. 
 
 From version B51 you can also set your stick center value, or even auto calibrate RPY channels on data output page. This is mostly for 
 radios without trimming capabilities like DJI.
 
+From version B60 it is possible to select your channel order TAER or AETR.
 ***
 Q: **Do i need to backup ULTRA configuration before firmware update?**
 
