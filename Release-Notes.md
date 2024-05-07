@@ -6,7 +6,7 @@
 - Moved serial port configuration to separate page in osd
 - Added configurable motor poles to osd (Advanced)
 - Improved RPM assist. A LOT!
-- Rewritten blackbox logger support for latest BF 4.5 goodies.
+- Rewritten blackbox logger support for latest BF 4.5 goodies. (Thank you BF)
 - Added full flight spectrograph for analog osd. (Hardware tools, Gyro spectrum)
 - Added Gyro spectrum source (raw or filtered) to osd. (Filters page)
 
