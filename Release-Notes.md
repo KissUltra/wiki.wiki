@@ -2,6 +2,14 @@
 - Fixed 3D model rotation (Thank you MikeP)
 - Added channel order selector (TAER, AETR) (Thank you krunked and limon (Ivan))
 - Added configurable buzzer alarm on low lipo. (Thank you PR-FPV)
+- Fixed rare main menu redraw issue on analog osd
+- Moved serial port configuration to separate page in osd
+- Added configurable motor poles to osd (Advanced)
+- Improved RPM assist. A LOT!
+- Rewritten blackbox logger support for latest BF 4.5 goodies.
+- Added full flight spectrograph for analog osd. (Hardware tools, Gyro spectrum)
+- Added Gyro spectrum source (raw or filtered) to osd. (Filters page)
+
 
 #### 2.0.1-B59 (Latest)
 - Improved level mode (please set MKP=150 in OSD. FC Config / Advanced settings.
