@@ -9,7 +9,7 @@
 - Rewritten blackbox logger support for latest BF 4.5 goodies. (Thank you BF)
 - Added full flight spectrograph for analog osd. (Hardware tools, Gyro spectrum)
 - Added Gyro spectrum source (raw or filtered) to osd. (Filters page)
-- Fixed call sign editor on analog osd
+- Fixed call sign editor on analog osd (Thank you Alin)
 
 
 #### 2.0.1-B59 (Latest)
