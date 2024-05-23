@@ -10,6 +10,7 @@
 - Added full flight spectrograph for analog osd. (Hardware tools, Gyro spectrum)
 - Added Gyro spectrum source (raw or filtered) to osd. (Filters page)
 - Fixed call sign editor on analog osd (Thank you Alin)
+- Fixed occasional motor wizard saving issue on blheli (Thank you BangDingOww and Rodrigo Bouvier)
 
 
 #### 2.0.1-B59 (Latest)
