@@ -4,7 +4,7 @@
 - Added configurable buzzer alarm on low lipo. (Thank you PR-FPV)
 - Fixed rare main menu redraw issue on analog osd
 - Moved serial port configuration to separate page in osd
-- Added configurable motor poles to osd (Advanced)
+- Added configurable motor magnets to osd (Advanced)
 - Improved RPM assist. A LOT!
 - Rewritten blackbox logger support for latest BF 4.5 goodies. (Thank you BF)
 - Added full flight spectrograph for analog osd. (Hardware tools, Gyro spectrum)
