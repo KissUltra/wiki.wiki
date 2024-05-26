@@ -11,6 +11,7 @@
 - Added Gyro spectrum source (raw or filtered) to osd. (Filters page)
 - Fixed call sign editor on analog osd (Thank you Alin)
 - Fixed occasional motor wizard saving issue on blheli (Thank you BangDingOww and Rodrigo Bouvier)
+- Fixed TBS Crossfire tool to support 3.36 (Thank you Alin) 
 
 
 #### 2.0.1-B59 (Latest)
