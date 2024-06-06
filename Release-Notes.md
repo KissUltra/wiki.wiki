@@ -1,4 +1,6 @@
 #### 2.0.1-B61 (Upcoming)
+- Add AHI for analog and O3 osd
+- Add passthrough for AM32 escs
 
 #### 2.0.1-B60 (Latest)
 - Fixed 3D model rotation (Thank you MikeP)
