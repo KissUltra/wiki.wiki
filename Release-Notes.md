@@ -18,7 +18,7 @@
 - Fixed TBS Crossfire tool to support 3.36 (Thank you Alin) 
 
 
-#### 2.0.1-B59 (Latest)
+#### 2.0.1-B59
 - Improved level mode (please set MKP=150 in OSD. FC Config / Advanced settings.
 - Improved RTH
 - Fixed bug with level mode switch in RTH (Thank you Kostanye)
