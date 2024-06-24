@@ -1,7 +1,7 @@
 #### 2.0.1-B61 (Upcoming)
 - Added AHI for analog and O3 osd
 - Added passthrough for AM32 escs
-- Added "craft safety" feature
+- Added "Craft Safety" feature.
 - Improved Roll/Pitch filtering
 
 #### 2.0.1-B60 (Latest)
