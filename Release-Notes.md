@@ -2,7 +2,7 @@
 - Added AHI for analog and O3 osd
 - Added passthrough for AM32 escs
 - Added "craft safety" feature
-- Changed Roll/Pitch filtering
+- Improved Roll/Pitch filtering
 
 #### 2.0.1-B60 (Latest)
 - Fixed 3D model rotation (Thank you MikeP)
