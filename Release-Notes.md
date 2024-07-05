@@ -1,9 +1,9 @@
-#### 2.0.1-B61 (Upcoming)
+#### 2.0.1-B61 (Latest)
 - Added AHI for analog and O3 osd.
 - Added passthrough for AM32 escs.
 - Added "Craft Safety" feature.
 
-#### 2.0.1-B60 (Latest)
+#### 2.0.1-B60
 - Fixed 3D model rotation (Thank you MikeP)
 - Added channel order selector (TAER, AETR) (Thank you krunked and limon (Ivan))
 - Added configurable buzzer alarm on low lipo. (Thank you PR-FPV)
