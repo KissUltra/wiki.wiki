@@ -1,3 +1,6 @@
+#### 2.0.1-B62 (Upcoming)
+- Added RTH abort watchdog if quad cannot gain altitude.
+
 #### 2.0.1-B61 (Latest)
 - Added AHI for analog and O3 osd.
 - Added passthrough for AM32 escs.
