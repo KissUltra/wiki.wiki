@@ -2,6 +2,7 @@
 - Added RTH abort watchdog if quad cannot gain altitude. (Thank you MikeP).
 - Remove 26v limit for lipo voltage alarm (Thank you bad4life).
 - Remove 230k bod option from HD0 MSP (Thank you BananaPants).
+- Fixed pitch cutoff limit in the GUI (Thank you bad4life).
 
 #### 2.0.1-B61 (Latest)
 - Added AHI for analog and O3 osd.
