@@ -1,5 +1,6 @@
 #### 2.0.1-B62 (Upcoming)
 - Added RTH abort watchdog if quad cannot gain altitude.
+- Remove 26v limit for lipo voltage alarm
 
 #### 2.0.1-B61 (Latest)
 - Added AHI for analog and O3 osd.
