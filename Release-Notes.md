@@ -3,6 +3,7 @@
 - Remove 26v limit for lipo voltage alarm (Thank you bad4life).
 - Remove 230k baud option from HD0 MSP (Thank you BananaPants).
 - Fixed pitch cutoff limit in the GUI (Thank you bad4life).
+- Fixed VTX power limit on lua (Thank you alin)
 
 #### 2.0.1-B61 (Latest)
 - Added AHI for analog and O3 osd.
