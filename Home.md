@@ -112,7 +112,7 @@ calibrate accelerometer and assign RTH switch on AUX channel. You also can chang
 ***
 Q: **How can i enter ULTRA OSD?**
 
-A: Just hold yaw left for 3 seconds. 
+A: Just hold yaw left for 3 seconds. This will work on any CANVAS osd and analog. It will NOT work on DJI MSP OSD.
 ***
 Q: **How can i change something in ULTRA OSD?**
 
