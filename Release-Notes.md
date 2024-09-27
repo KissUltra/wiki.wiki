@@ -6,6 +6,7 @@
 - Fixed VTX power limit on lua (Thank you alin)
 - Added VTX Powers hardware tool for SA2.1 VTXses
 - Made turtle mode on voltara less agressive
+- Added export/import wizard for GUI
 
 #### 2.0.1-B61 (Latest)
 - Added AHI for analog and O3 osd.
