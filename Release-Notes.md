@@ -5,8 +5,9 @@
 - Fixed pitch cutoff limit in the GUI (Thank you bad4life).
 - Fixed VTX power limit on lua (Thank you alin)
 - Added VTX Powers hardware tool for SA2.1 VTXses
-- Made turtle mode on voltara less agressive
-- Added export/import wizard for GUI
+- Made turtle mode on voltara less agressive (Thank you Liviu and AuxPlumes)
+- Added export/import wizard for GUI (Thank you krknopp)
+- Disabled lipo alarm beeper when usb is connected (Thank you alin)
 
 #### 2.0.1-B61 (Latest)
 - Added AHI for analog and O3 osd.
