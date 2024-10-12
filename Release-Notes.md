@@ -8,7 +8,7 @@
 - Made turtle mode on voltara less agressive (Thank you Liviu and AuxPlumes)
 - Added export/import wizard for GUI (Thank you krknopp)
 - Disabled lipo alarm beeper when usb is connected (Thank you alin)
-- Fixed more then 4 motors support for AM32 passthrough.
+- Fixed more than 4 motors support for AM32 passthrough.
 
 #### 2.0.1-B61 (Latest)
 - Added AHI for analog and O3 osd.
