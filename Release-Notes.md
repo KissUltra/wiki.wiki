@@ -9,6 +9,7 @@
 - Added export/import wizard for GUI (Thank you krknopp)
 - Disabled lipo alarm beeper when usb is connected (Thank you alin)
 - Fixed more than 4 motors support for AM32 passthrough.
+- Always show Beep on Alarm setting (Thank you alin)
 
 #### 2.0.1-B61 (Latest)
 - Added AHI for analog and O3 osd.
