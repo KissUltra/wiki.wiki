@@ -1,4 +1,5 @@
 #### 2.0.1-B62 (Upcoming)
+- Added ELRS passthrough
 - Added RTH abort watchdog if quad cannot gain altitude. (Thank you MikeP).
 - Remove 26v limit for lipo voltage alarm (Thank you bad4life).
 - Remove 230k baud option from HD0 MSP (Thank you BananaPants).
