@@ -13,6 +13,7 @@
 - Always show Beep on Alarm setting (Thank you alin)
 - Add quad power wattage to statistics (Thank you alin)
 - Fixed logger bug when Yaw D = 0 (Thank you alin)
+- Removed current divider from gui and osd when its cant be used (Thank you alin)
 
 #### 2.0.1-B61 (Latest)
 - Added AHI for analog and O3 osd.
