@@ -1,4 +1,6 @@
-#### 2.0.1-B62 (Upcoming)
+#### 2.0.1-B63 (Upcoming)
+
+#### 2.0.1-B62 (Latest)
 - Added ELRS passthrough
 - Added RTH abort watchdog if quad cannot gain altitude. (Thank you MikeP).
 - Remove 26v limit for lipo voltage alarm (Thank you bad4life).
@@ -15,7 +17,7 @@
 - Fixed logger bug when Yaw D = 0 (Thank you alin)
 - Removed current divider from gui and osd when its cant be used (Thank you alin)
 
-#### 2.0.1-B61 (Latest)
+#### 2.0.1-B61
 - Added AHI for analog and O3 osd.
 - Added passthrough for AM32 escs.
 - Added "Craft Safety" feature.
