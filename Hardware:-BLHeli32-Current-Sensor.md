@@ -20,8 +20,8 @@ Some rare escs with 4 installed shunts can provide fully compatible with Kiss DS
 you dont have to do anything special, all will work out of the box. Unfortunately, its easier to spot unicorn then find 
 such ESC in a real world... May be it will work with BLHeli singles?
 
-If you are using Voltara ESC, just connect telemetry wire or use provided 8 pin cable. By default, ultra will be
-using esc telemetry for voltage and current sensor. Thats it. If you are switching from BLHELI esc, make sure to set proper
+If you are using Voltara ESC, just connect telemetry wire or use provided 8 pin cable. By default, ultra will
+use esc telemetry for voltage and current sensor. Thats it. If you are switching from BLHELI esc, make sure to set proper
 motor layout (or just re run motor wizard) and set voltage and current source to ESC TELEMETRY on advanced page of the gui.
 
 **Digital (DShot) Voltage + Analog current**
