@@ -1,5 +1,5 @@
 #### 2.0.1-B63 (Upcoming)
-- [TODO] Change low limit for yaw d in inflight tuning (thank you flysohigh).
+- Fixed low limit for yaw d in inflight tuning (thank you flysohigh).
 
 #### 2.0.1-B62 (Latest)
 - Added ELRS passthrough
