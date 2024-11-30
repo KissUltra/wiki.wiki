@@ -104,6 +104,10 @@ Q: **Do i need to backup ULTRA configuration before firmware update?**
 A: You don't. ULTRA never looses its configuration. You certainly can of course. Keep in mind, that OSD configuration 
 can be backed up from OSD page of the GUI separately from FC configuration. Its made for people who want to share same
 OSD config on multiple quads.
+
+From version B62 configs are merged, ultra alsways backups FC and OSD configuration to ONE file. When you restore it
+you can select what part you want to restore.
+
 ***
 Q: **Does ULTRA have RTH?**
 
