@@ -2,6 +2,7 @@
 - Fixed low limit for yaw d in inflight tuning (thank you flysohigh)
 - Fixed crossfire issue with firmware 6.42 on OSD crossfire tools (thank you Alin)
 - Fixed crossfire LUA support (thank you Alin)
+- Fixed craft safety bug in lebvel mode (Thank you looka)
 - Added global font selection tool for analog OSD (thank you Alin)
 - Added voltara fast telemetry mode
 
