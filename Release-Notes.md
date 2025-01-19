@@ -2,12 +2,12 @@
 - Added [censored] mode.
 
 #### 2.0.1-B63 (Latest)
+- Added voltara fast telemetry mode (Voltara fw v1.45 required)
 - Fixed low limit for yaw d in inflight tuning (thank you flysohigh)
 - Fixed crossfire issue with firmware 6.42 on OSD crossfire tools (thank you Alin)
 - Fixed crossfire LUA support (thank you Alin)
 - Fixed craft safety bug in level mode (Thank you loooka)
 - Added global font selection tool for analog OSD (thank you Alin)
-- Added voltara fast telemetry mode
 
 #### 2.0.1-B62
 - Added ELRS passthrough
