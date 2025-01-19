@@ -1,4 +1,7 @@
-#### 2.0.1-B63 (Upcoming)
+#### 2.0.1-B64 (Upcoming)
+- Added [censored] mode.
+
+#### 2.0.1-B63 (Latest)
 - Fixed low limit for yaw d in inflight tuning (thank you flysohigh)
 - Fixed crossfire issue with firmware 6.42 on OSD crossfire tools (thank you Alin)
 - Fixed crossfire LUA support (thank you Alin)
@@ -6,7 +9,7 @@
 - Added global font selection tool for analog OSD (thank you Alin)
 - Added voltara fast telemetry mode
 
-#### 2.0.1-B62 (Latest)
+#### 2.0.1-B62
 - Added ELRS passthrough
 - Added RTH abort watchdog if quad cannot gain altitude. (Thank you MikeP).
 - Remove 26v limit for lipo voltage alarm (Thank you bad4life).
