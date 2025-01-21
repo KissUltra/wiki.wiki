@@ -1,5 +1,5 @@
 #### 2.0.1-B64 (Upcoming)
-- Added [censored] mode.
+- Added Altitude Hold mode. No GPS needed.
 
 #### 2.0.1-B63 (Latest)
 - Added voltara fast telemetry mode (Voltara fw v1.45 required)
