@@ -1,5 +1,6 @@
 #### 2.0.1-B64 (Upcoming)
 - Added Altitude Hold mode. No GPS needed.
+- Returned and Improved Cinematic Frame. (Thank you LarcoFPV)
 
 #### 2.0.1-B63 (Latest)
 - Added voltara fast telemetry mode (Voltara fw v1.45 required)
