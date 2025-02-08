@@ -2,6 +2,7 @@
 - Added Altitude Hold mode. No GPS needed.
 - Added Ultra OSD support for O3 with Googles v2. (Thank you PR-FPV)
 - Added PWM mode for LED (Thank you Phantom)
+- Added ON/OFF mode for LED (Thank you Alin)
 - Returned and Improved Cinematic Frame. (Thank you LarcoFPV)
 
 #### 2.0.1-B63 (Latest)
