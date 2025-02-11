@@ -1,7 +1,7 @@
 #### 2.0.1-B64 (Upcoming)
 - Added Altitude Hold mode. No GPS needed.
 - Added Inflight Tuning for Altitude Hold.
-- Added Ultra OSD Fonts support for O3 with Googles v2. (Thank you PR-FPV and NuclearSquirrel)
+- Added Ultra Fonts support for O3 with Googles v2. (Thank you PR-FPV and NuclearSquirrel)
 - Added PWM mode for LED (Thank you Phantom)
 - Added ON/OFF mode for LED (Thank you Alin)
 - Returned and Improved Cinematic Frame. (Thank you LarcoFPV)
