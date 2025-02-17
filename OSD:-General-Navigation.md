@@ -20,9 +20,9 @@ Select **SAVE** or **CANCEL** buttons and then click **SELECT** to perform desir
 <img src="https://raw.githubusercontent.com/wiki/KissUltra/wiki/images/menu-save.png" alt="Menu Save" width="400">
 
 
-   Most of the OSD pages have extra context menu, that can be called by holding **SELECT** for 2 seconds. For example, you can open pid 
-   presets page on PIDs page, extra menu on crossfire and voltara devices etc. If context menu is available, GUI OSD Mirror will show 
-   you little "=" icon under the screen of osd.
+    Most of the OSD pages have extra context menu, that can be called by holding **SELECT** for 2 seconds. For example, you can open pid 
+    presets page on PIDs page, extra menu on crossfire and voltara devices etc. If context menu is available, GUI OSD Mirror will show
+    you little "=" icon under the screen of osd.
 
 
 B48 note. You can use your mouse in OSD Mirror for navigation and changing of parameters. Very easy! The message will appear on the osd screens that support mouse modes.
