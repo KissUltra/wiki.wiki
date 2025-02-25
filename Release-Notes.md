@@ -4,7 +4,9 @@
 - Added Ultra Fonts support for O3 with Googles v2. (Thank you PR-FPV and NuclearSquirrel)
 - Added PWM mode for LED (Thank you Phantom)
 - Added ON/OFF mode for LED (Thank you Alin)
+- Added OSD support for all radio modes.
 - Returned and Improved Cinematic Frame. (Thank you LarcoFPV)
+
 
 #### 2.0.1-B63 (Latest)
 - Added voltara fast telemetry mode (Voltara fw v1.45 required)
