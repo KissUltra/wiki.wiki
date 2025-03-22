@@ -1,4 +1,6 @@
 #### 2.0.1-B64 (Upcoming)
+- Added AM32 setup tool.
+- Added AM32 detection and Fast telemetry. (Thank you Alka)
 - Added Altitude Hold mode. No GPS needed.
 - Added Inflight Tuning for Altitude Hold.
 - Added Ultra Fonts support for O3 with Googles v2. (Thank you PR-FPV and NuclearSquirrel)
