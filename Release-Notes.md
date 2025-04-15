@@ -9,7 +9,7 @@
 - Added OSD support for all radio modes.
 - Returned and Improved Cinematic Frame. (Thank you LarcoFPV)
 - Fixed ELRS passthrough BF 4.6 bug. (Thank you Betaflight)
-GUI Changes:
+##GUI Changes:
 - Simplified configuration page
 - Added Altitude Hold pids and AUX switch
 
