@@ -12,7 +12,6 @@
 - Fixed ELRS passthrough BF 4.6 bug. (Thank you Betaflight)
 - [GUI] Simplified configuration page
 - [GUI] Added Altitude Hold pids and AUX switch
-- [GUI] Added new configuration parameters
 
 
 #### 2.0.1-B63 (Latest)
