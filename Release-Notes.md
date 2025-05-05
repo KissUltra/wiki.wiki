@@ -8,6 +8,7 @@
 - Added ON/OFF mode for LED (Thank you Alin)
 - Added true HSV colors for LED on a knob (Thank you Alin)
 - Added OSD support for all radio modes.
+- Added ELRS support to TBS Crossfire tool. (Thank you PK)
 - Returned and Improved Cinematic Frame. (Thank you LarcoFPV)
 - Fixed ELRS passthrough BF 4.6 bug. (Thank you Betaflight)
 - [GUI] Simplified configuration page
