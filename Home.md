@@ -73,10 +73,12 @@ A: ULTRA comes with following OSDs.
 - Analog (full graphical osd with transparency)
 - MSP OSD
 - HD0 Canvas
-- DJI WTF Canvas
-- DJI O3 Normal
-- DJI O3 HD
 - Walksnail Avatar
+- DJI WTF Canvas
+- DJI NuclearSquirel WTF mod
+- DJI O3,O4 Normal (BF FONTS!)
+- DJI O3,O4 HD (BF FONTS!)
+
 
 All digital OSDs are different, and we try to use as much features as they provide. OSD Mirror (OSD tab in the GUI) shows you EXACT copy
 of the OSD you will see in your googles.
