@@ -1,4 +1,6 @@
-#### 2.0.1-B64 (Upcoming)
+#### 2.0.1-B65 (Upcoming)
+
+#### 2.0.1-B64 (Latest)
 - Added AM32 setup tool.
 - Added AM32 detection and Fast telemetry. (Thank you Alka)
 - Added Altitude Hold mode. No GPS needed.
@@ -14,8 +16,7 @@
 - [GUI] Simplified configuration page
 - [GUI] Added Altitude Hold pids and AUX switch
 
-
-#### 2.0.1-B63 (Latest)
+#### 2.0.1-B63
 - Added voltara fast telemetry mode (Voltara fw v1.45 required)
 - Fixed low limit for yaw d in inflight tuning (thank you flysohigh)
 - Fixed crossfire issue with firmware 6.42 on OSD crossfire tools (thank you Alin)
