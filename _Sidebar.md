@@ -37,7 +37,7 @@ Tips and tricks<br />
 
 [Firmware Rescue Mode](https://github.com/KissUltra/wiki/wiki/Firmware:-Rescue-Mode)<br />
 [BLHeli32 Current Sensor](https://github.com/KissUltra/wiki/wiki/Hardware:-BLHeli32-Current-Sensor)<br />
-[BLHeli32 Dividers](https://github.com/KissUltra/wiki/wiki/Tuning:-BLHeli32-Dividers)<br />
+[BL32 / AM32 Dividers](https://github.com/KissUltra/wiki/wiki/Tuning:-BLHeli32---AM32-Dividers)<br />
 [BLHeli32 Settings](https://github.com/KissUltra/wiki/wiki/BLHeli32-Settings)<br />
 [Knob Emulation](https://github.com/KissUltra/wiki/wiki/Knob-Emulation)<br />
 
