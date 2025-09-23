@@ -12,4 +12,4 @@ KISS Ultra flight controllers from BLHeli32 ESCs, but the data returned from eac
 | Foxeer | Reaper Mini 45A | 1310 |
 | Holybro | Tekko f4 metal 4in1 65amp | 1422 |
 | AM32: Sequire | 70A | 1175 | 
-| AM32: Halo | 70A | 1350 | 
+| AM32: Halo | 70A | 1275 | 
