@@ -4,15 +4,25 @@
 Hardware <br />
 
 [Ultra Info](https://github.com/KissUltra/wiki/wiki/Hardware:-FCFC-Ultra)<br />
-[Ultra v1 Wiring Diagram](https://raw.githubusercontent.com/wiki/KissUltra/wiki/images/KISS_ULTRA_Flight-Controller_Anschlussplan_Wiringplan.png)<br />
-[Ultra Mini v1 Wiring Diagram](https://raw.githubusercontent.com/wiki/KissUltra/wiki/images/Kiss_Ultra_Mini_Wiring_Diagram_v.3.jpg)<br />
-[Ultra v2 Wiring Diagram](https://raw.githubusercontent.com/wiki/KissUltra/wiki/images/KISS_ULTRA2_Flight-Controller.png)<br />
-[Ultra Mini v2 Wiring Diagram](https://raw.githubusercontent.com/wiki/KissUltra/wiki/images/mini_v2_pinout.png)<br />
-[Ultra v3 Pinout](https://raw.githubusercontent.com/wiki/KissUltra/wiki/images/ultra_v3_pinout.png)<br />
 [Wiring Tips](https://github.com/KissUltra/wiki/wiki/Hardware:-Wiring-Tips)<br />
 [Motor Pads](https://github.com/KissUltra/wiki/wiki/Hardware:-Motor-Pads)<br />
 [Camera Control](https://github.com/KissUltra/wiki/wiki/Hardware:-Camera-Control)<br />
 [Ultra PDB](https://github.com/KissUltra/wiki/wiki/Hardware:-Ultra-PDB)<br />
+
+Pinouts and Diagrams<br />
+
+V1 <br />
+[Ultra v1](https://raw.githubusercontent.com/wiki/KissUltra/wiki/images/KISS_ULTRA_Flight-Controller_Anschlussplan_Wiringplan.png) / 
+[Ultra Mini v1](https://raw.githubusercontent.com/wiki/KissUltra/wiki/images/Kiss_Ultra_Mini_Wiring_Diagram_v.3.jpg)<br />
+
+V2 <br />
+[Ultra v2](https://raw.githubusercontent.com/wiki/KissUltra/wiki/images/KISS_ULTRA2_Flight-Controller.png) / 
+[Ultra Mini v2](https://raw.githubusercontent.com/wiki/KissUltra/wiki/images/mini_v2_pinout.png)<br />
+
+V3 <br />
+[Ultra v3](https://raw.githubusercontent.com/wiki/KissUltra/wiki/images/ultra_v3_pinout.png)<br />
+
+<br />
 
 Releases <br />
 
