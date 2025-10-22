@@ -58,3 +58,11 @@ capable if 8s 🙂
 - New gyro IIM-42652
 - Removed some useless pads, cleaner pcb
 - Same hex firmware for all ultra FCs
+
+# V3 changes
+
+- 12v/5v 2a BECs
+- Added 12v on serial connectors
+- Changed baro to BMP390
+- Changed connector to USBC
+- Added SBUS input on serial connectors
