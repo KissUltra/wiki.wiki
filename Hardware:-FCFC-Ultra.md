@@ -61,7 +61,7 @@ capable if 8s 🙂
 
 # V3 changes
 
-- 12v/5v 2a BECs
+- 12v/5v 2A BECs
 - Added 12v on serial connectors
 - Changed baro to BMP390
 - Changed connector to USBC
