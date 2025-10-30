@@ -1,4 +1,7 @@
 #### 2.0.1-B65 (Upcoming)
+- Added ESC telemetry to motor test tool
+- Added support for AM32 configuration v3
+
 
 #### 2.0.1-B64 (Latest)
 - Added AM32 setup tool.
