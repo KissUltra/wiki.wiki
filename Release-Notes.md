@@ -3,6 +3,7 @@
 - Added support for AM32 configuration v3 (Thank you Alka)
 - Added all motors rpms sensor to OSD
 - Fixed Camera control bug (Thank you Alin)
+- Fixed ELRS v4 empty options issue
 - Added ...
 
 
