@@ -6,6 +6,11 @@ you might regret later :)
 
 ### FAQ
 
+Q: **How can i flash AM32 esc with special ultra firmware?**
+
+A: You must download firmware for your esc from [AM32 ULTRA FIRMWARE v100.19](https://github.com/AlkaMotors/AM32/releases/tag/v100.19) flash it ignoring mcu layout 
+as local hex file. After that you will see AM32 ESC and FAST TELEMETRY on OSD. 
+
 ***
 Q: **How can i wire HD air unit to ULTRA?**
 
