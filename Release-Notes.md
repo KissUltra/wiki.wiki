@@ -4,6 +4,7 @@
 - Added all motors rpms sensor to OSD
 - Fixed Camera control bug (Thank you Alin)
 - Fixed ELRS v4 empty options issue
+- Fixed buzzer issue (Thank you Alin)
 - Added ...
 
 
