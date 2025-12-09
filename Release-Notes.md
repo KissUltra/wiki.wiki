@@ -1,9 +1,9 @@
 #### 2.0.1-B65 (Upcoming)
 - Added ESC telemetry to motor test tool
 - Added support for AM32 configuration v3 (Thank you Alka)
-- Added all motors rpms sensor to OSD
+- Added all motors rpms sensor to OSD (Thank you Alin)
 - Fixed Camera control bug (Thank you Alin)
-- Fixed ELRS v4 empty options issue
+- Fixed ELRS v4 empty options issue (Thank you ELRS)
 - Fixed buzzer issue (Thank you Alin)
 - Added ...
 
