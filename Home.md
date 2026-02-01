@@ -10,7 +10,7 @@ you might regret later :)
 
 Q: **How can I have HD frame on DJI googles?**
 
-A: On DJI googles. Go Settings -> Camera -> Safe Zone and define rectangle that will be shown on the screen.
+A: On DJI googles. Go Settings -> Camera -> Safe Zone and define rectangle that will be shown on the screen. (Thank you Ivan Tyurin)
 
 ***
 Q: **How can i flash AM32 esc with special ultra firmware?**
