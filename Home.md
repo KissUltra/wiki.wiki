@@ -6,6 +6,11 @@ you might regret later :)
 
 ### FAQ
 
+Q: **How can i get HD frame on DJI googles with ultra?
+
+A: On DJI googles. Go Settings -> Camera -> Safe Zone and define rectangle that will be shown on the screen.
+
+***
 Q: **How can i flash AM32 esc with special ultra firmware?**
 
 A: You must download firmware for your esc from [AM32 ULTRA FIRMWARE v100.20](https://github.com/AlkaMotors/AM32/releases/tag/v100.20) flash it ignoring mcu layout 
