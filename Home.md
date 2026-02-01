@@ -6,6 +6,8 @@ you might regret later :)
 
 ### FAQ
 
+***
+
 Q: **How can i get HD frame on DJI googles with ultra?**
 
 A: On DJI googles. Go Settings -> Camera -> Safe Zone and define rectangle that will be shown on the screen.
