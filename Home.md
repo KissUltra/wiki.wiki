@@ -62,7 +62,7 @@ to FC Sensor. Thats it! You have voltage and current. Don't forget to calibrate 
 ***
 Q: **Which ESC can i use with ULTRA?**
 
-A: Pretty much any recent ESC will work. For maximum performance, we recommend ESC with support of DShot2400. Voltara 70A, Kiss ESC, Any BlHELI32 / AM32 esc on F0, F3 and F4 chips (that marked DShot1200 max) will work just fine. Fettec works too but using OneWire is NOT recommended. All mentioned above ESCs support ESC passthrough on ultra for ease of configuration. ESC also (partially) can be configured from the GUI or OSD. Voltara 70A is FULLY integrated with Ultra FC and designed to be plug and play with it with provided 8-8 cable. You can change its configuration via OSD and flash it with Ultra GUI. 
+A: Pretty much any recent ESC will work. For maximum performance, we recommend ESC with support of DShot2400. Ultra ESC, Voltara 70A, Kiss ESC, Any BlHELI32 / AM32 esc on F0, F3 and F4 chips (that marked DShot1200 max) will work just fine. Fettec works too but using OneWire is NOT recommended. All mentioned above ESCs support ESC passthrough on ultra for ease of configuration. ESC also (partially) can be configured from the GUI or OSD. Ultra ESC is FULLY integrated with Ultra FC and designed to be plug and play with it with provided 8-8 cable. You can change its configuration via GUI/OSD and flash it with Ultra GUI. 
 
 ***
 Q: **What are recommended BLHeli32 settings for ULTRA?**
