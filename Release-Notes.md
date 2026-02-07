@@ -1,4 +1,6 @@
-#### 2.0.1-B65 (Upcoming)
+#### 2.0.1-B66 (Upcoming)
+
+#### 2.0.1-B65 (Latest)
 - Added ESC telemetry to motor test tool
 - Added support for AM32 configuration v3 (Thank you Alka)
 - Added all motors rpms sensor to OSD (Thank you Alin)
@@ -7,10 +9,9 @@
 - Fixed Camera control bug (Thank you Alin)
 - Fixed ELRS v4 empty options issue (Thank you ELRS)
 - Fixed buzzer issue (Thank you Alin)
-- Added ...
+- Added Ultra ESC support
 
-
-#### 2.0.1-B64 (Latest)
+#### 2.0.1-B64
 - Added AM32 setup tool.
 - Added AM32 detection and Fast telemetry. (Thank you Alka)
 - Added Altitude Hold mode. No GPS needed.
