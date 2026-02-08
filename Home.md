@@ -7,7 +7,12 @@ you might regret later :)
 ### FAQ
 
 ***
+Q: What is ESC Resque mode?
 
+A: When for some reason the flashing of esc was interrupted/failed, the rescue will help you recover it back easy. 
+There is NO WAY to brick the esc by software. How it works: 1.Load firmware 2.Tick “rescue mode” 3.Press flash 4.Connect lipo. Flashing will start. 5. Done
+
+***
 Q: **How can I have HD frame on DJI googles?**
 
 A: On DJI googles. Go Settings -> Camera -> Safe Zone and define rectangle that will be shown on the screen. (Thank you Ivan Tyurin)
