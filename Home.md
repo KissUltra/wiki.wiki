@@ -7,7 +7,7 @@ you might regret later :)
 ### FAQ
 
 ***
-Q: What is ESC Rescue mode?
+Q: **What is ESC Rescue mode?**
 
 A: When for some reason the flashing of esc was interrupted/failed, the rescue will help you recover it back easy. 
 There is NO WAY to brick the esc by software. How it works: 1. Load firmware 2. Tick “rescue mode” 3. Press flash 4. Connect lipo. Flashing will start. 5. Done
