@@ -20,7 +20,7 @@ V2 <br />
 [Ultra Mini v2](https://raw.githubusercontent.com/wiki/KissUltra/wiki/images/mini_v2_pinout.png)<br />
 
 V3 <br />
-[Ultra v3](https://raw.githubusercontent.com/wiki/KissUltra/wiki/images/ultra_v3_pinout.png)<br /> /
+[Ultra v3](https://raw.githubusercontent.com/wiki/KissUltra/wiki/images/ultra_v3_pinout.png) /
 [Ultra Mini v3](https://raw.githubusercontent.com/wiki/KissUltra/wiki/images/ultra_v3_mini_pinout.png)<br />
 
 <br />
