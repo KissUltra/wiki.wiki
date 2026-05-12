@@ -28,7 +28,8 @@ Q: **How can i wire HD air unit to ULTRA?**
 
 A: HD system is mere serial device. So you wire tx to fc rx and rx to fc tx. You can use
 serial ports 1, 3, 4, 6 for that. Its HIGHLY recommended to power HD vtx from LIPO PADS ON ESC
-via BEC.
+via BEC un Ultra v1 and v2. Ultra v3 has 12v bec on board, and capable of powering hd systems/analog vtx from 12v pads 
+and pins on serial connnectors.
  <br />
 
 ***
