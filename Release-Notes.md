@@ -1,6 +1,7 @@
 #### 2.0.1-B66 (Upcoming)
 - Added RGBW leds support
 - Added LED strobe
+- Added AM32 FC sensor configuration warnings
 
 
 #### 2.0.1-B65 (Latest)
