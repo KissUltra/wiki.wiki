@@ -1,4 +1,7 @@
 #### 2.0.1-B66 (Upcoming)
+- Added RGBW leds support
+- Added LED strobe
+
 
 #### 2.0.1-B65 (Latest)
 - Added ESC telemetry to motor test tool
