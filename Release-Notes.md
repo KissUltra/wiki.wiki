@@ -2,6 +2,7 @@
 - Added RGBW leds support
 - Added LED strobe
 - Added AM32/BL32 FC sensor configuration warnings
+- Fixed a bug when soft arm was not working when adaptive filter is off (Thank you Alin)
 
 
 #### 2.0.1-B65 (Latest)
