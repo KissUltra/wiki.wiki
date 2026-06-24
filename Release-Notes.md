@@ -3,7 +3,8 @@
 - Added LED strobe
 - Added AM32/BL32 FC sensor configuration warnings
 - Fixed a bug when soft arm was not working when adaptive filter is off (Thank you Alin)
-- Show closest pids profile to current pids in profile selection menu. (Thank you firemike1)
+- Show selected pids profile in profile selection menu. (Thank you firemike1)
+- Added minimum frequency for RPM Assist (50-150 hz). Useful for cinelifters and small quads. (Thank you BrianWhite)
 
 
 #### 2.0.1-B65 (Latest)
