@@ -4,6 +4,7 @@
 - Added AM32/BL32 FC sensor configuration warnings
 - Added minimum frequency for RPM Assist (50-150 hz). Useful for cinelifters and small quads. (Thank you BrianWhite)
 - Added serial port test tool
+- Changed iterm relax parameters
 - Fixed a bug when soft arm was not working when adaptive filter is off (Thank you Alin)
 - Show selected pids profile in profile selection menu. (Thank you firemike1)
 
