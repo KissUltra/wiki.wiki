@@ -7,6 +7,11 @@ you might regret later :)
 ### FAQ
 
 ***
+Q: **What is CRAFT ERROR?**
+
+A: Craft error is a safety condition when ultra think that your quad is severly misconfigured. It will prohibit the Arming. Please check your motors layout/rotation and fc orientation. On data output page you can test your motors one by one and check movements of the lil model on the screen. It must reflect movements of your quad.
+
+***
 Q: **What is ESC Rescue mode?**
 
 A: When for some reason the flashing of esc was interrupted/failed, the rescue will help you recover it back easy. 
