@@ -5,7 +5,7 @@
 - Added minimum frequency for RPM Assist (50-150 hz). Useful for cinelifters and small quads. (Thank you BrianWhite)
 - Added serial port test tool
 - Added trim safety (Thank you meatservo)
-- Changed iterm relax parameters
+- Changed iterm relax parameters (Thank you MikeX)
 - Fixed a bug when soft arm was not working when adaptive filter is off (Thank you Alin)
 - Show selected pids profile in profile selection menu. (Thank you firemike1)
 
