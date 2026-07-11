@@ -6,6 +6,7 @@
 - Added serial port test tool
 - Added trim safety (Thank you meatservo)
 - Changed iterm relax parameters (Thank you MikeX)
+- Changed limits of inflight tuning parameters (Thank you BrianWhite)
 - Fixed a bug when soft arm was not working when adaptive filter is off (Thank you Alin)
 - Show selected pids profile in profile selection menu. (Thank you firemike1)
 
