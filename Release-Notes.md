@@ -1,5 +1,5 @@
 #### 2.0.1-B66 (Upcoming)
-- Added RGBW leds support
+- Added RGBW leds support (Thank you Feferiddy)
 - Added LED strobe
 - Added AM32/BL32 FC sensor configuration warnings
 - Added minimum frequency for RPM Assist (50-150 hz). Useful for cinelifters and small quads. (Thank you BrianWhite)
