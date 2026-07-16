@@ -1,4 +1,6 @@
-#### 2.0.1-B66 (Upcoming)
+#### 2.0.1-B67 (Upcoming)
+
+#### 2.0.1-B66 (Latest)
 - Added RGBW leds support (Thank you Feferiddy)
 - Added LED strobe
 - Added AM32/BL32 FC sensor configuration warnings
@@ -10,9 +12,7 @@
 - Fixed a bug when soft arm was not working when adaptive filter is off (Thank you Alin)
 - Show selected pids profile in profile selection menu. (Thank you firemike1)
 
-
-
-#### 2.0.1-B65 (Latest)
+#### 2.0.1-B65
 - Added ESC telemetry to motor test tool
 - Added support for AM32 configuration v3 (Thank you Alka)
 - Added all motors rpms sensor to OSD (Thank you Alin)
