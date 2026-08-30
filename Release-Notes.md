@@ -1,4 +1,9 @@
 #### 2.0.1-B67 (Upcoming)
+- Added support for AM32 config v4
+- Added 4 custom text osd sensors
+- Added support for camlink (Thank you ItsFPV)
+- Added support for (limited) MSP protocol
+- Fixed walksnail bug on latest ws firmware
 
 #### 2.0.1-B66 (Latest)
 - Added RGBW leds support (Thank you Feferiddy)
