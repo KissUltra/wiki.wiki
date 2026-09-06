@@ -2,7 +2,7 @@
 - Added support for AM32 config v4
 - Added 4 custom text osd sensors
 - Added support for camlink (Thank you ItsFPV)
-- Added support for (limited) MSP protocol
+- Added support for (limited) MSP protocol on serial ports
 - Fixed walksnail bug on latest ws firmware
 - Fixed unstable ELRS v4.x detection (Thank you Alin and PK)
 
