@@ -46,7 +46,7 @@
 - [GUI] Added Altitude Hold pids and AUX switch
 
 #### 2.0.1-B63
-- Added voltara fast telemetry mode (Voltara fw v1.45 required)
+- Added ESC fast telemetry mode
 - Fixed low limit for yaw d in inflight tuning (thank you flysohigh)
 - Fixed crossfire issue with firmware 6.42 on OSD crossfire tools (thank you Alin)
 - Fixed crossfire LUA support (thank you Alin)
@@ -61,7 +61,7 @@
 - Fixed pitch cutoff limit in the GUI (Thank you bad4life).
 - Fixed VTX power limit on lua (Thank you alin)
 - Added VTX Powers hardware tool for SA2.1 VTXses
-- Made turtle mode on voltara less agressive (Thank you Liviu and AuxPlumes)
+- Made turtle less agressive (Thank you Liviu and AuxPlumes)
 - Added export/import wizard for GUI (Thank you krknopp)
 - Disabled lipo alarm beeper when usb is connected (Thank you alin)
 - Fixed more than 4 motors support for AM32 passthrough.
