@@ -4,7 +4,7 @@
 - Added support for camlink (Thank you ItsFPV)
 - Added support for (limited) MSP protocol on serial ports
 - Fixed walksnail bug on latest ws firmware
-- Fixed unstable ELRS v4.x detection (Thank you Alin and PK)
+- Improved ELRS v4.x detection (Thank you Alin and PK)
 
 #### 2.0.1-B66 (Latest)
 - Added RGBW leds support (Thank you Feferiddy)
