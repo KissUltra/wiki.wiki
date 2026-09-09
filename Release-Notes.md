@@ -3,6 +3,7 @@
 - Added 4 custom text osd sensors
 - Added support for camlink (Thank you ItsFPV)
 - Added support for (limited) MSP protocol on serial ports
+- Added new OSD background video (Thank you KoalaFPV)
 - Fixed walksnail bug on latest ws firmware
 - Improved ELRS v4.x detection (Thank you Alin and PK)
 
