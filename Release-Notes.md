@@ -6,6 +6,7 @@
 - Added new OSD background video (Thank you KoalaFPV)
 - Fixed walksnail bug on latest ws firmware
 - Improved ELRS v4.x detection (Thank you Alin and PK)
+- Cleaned up presets and added recommendations
 
 #### 2.0.1-B66 (Latest)
 - Added RGBW leds support (Thank you Feferiddy)
