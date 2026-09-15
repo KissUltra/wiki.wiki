@@ -2,6 +2,7 @@
 - Added support for AM32 config v4
 - Added 4 custom text osd sensors
 - Added support for camlink (Thank you ItsFPV)
+- Added OSD tool for CamCandy (Thank you Alin)
 - Added support for (limited) MSP protocol on serial ports
 - Added new OSD background video (Thank you KoalaFPV)
 - Added new OSD background video (Thank you MikeX)
