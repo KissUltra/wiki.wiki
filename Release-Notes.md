@@ -9,6 +9,7 @@
 - Fixed walksnail bug on latest ws firmware
 - Improved ELRS v4.x detection (Thank you Alin and PK)
 - Cleaned up presets and added recommendations
+- Added possibility to set power of analog vtx up to 5w (Thank you Jimmy B)
 
 #### 2.0.1-B66 (Latest)
 - Added RGBW leds support (Thank you Feferiddy)
