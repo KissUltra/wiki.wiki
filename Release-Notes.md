@@ -1,4 +1,6 @@
-#### 2.0.1-B67 (Upcoming)
+#### 2.0.1-B68 (Upcoming)
+
+#### 2.0.1-B67 (Latest)
 - Added support for AM32 config v4
 - Added 4 custom text osd sensors
 - Added support for camlink (Thank you ItsFPV)
@@ -11,7 +13,7 @@
 - Cleaned up presets and added recommendations
 - Added possibility to set power of analog vtx up to 10w (Thank you Jimmy B)
 
-#### 2.0.1-B66 (Latest)
+#### 2.0.1-B66
 - Added RGBW leds support (Thank you Feferiddy)
 - Added LED strobe
 - Added AM32/BL32 FC sensor configuration warnings
