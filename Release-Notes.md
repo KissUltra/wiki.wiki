@@ -1,6 +1,11 @@
-#### 2.0.1-B68 (Upcoming)
+#### 2.0.1-B69 (Upcoming)
 
-#### 2.0.1-B67 (Latest)
+#### 2.0.1-B68 (Latest)
+- Add CamCandy flashing tool
+- Add support for Ultra Mini ESC
+- Fixed empty custom texts and callsings
+
+#### 2.0.1-B67
 - Added support for AM32 config v4
 - Added 4 custom text osd sensors
 - Added support for camlink (Thank you ItsFPV)
