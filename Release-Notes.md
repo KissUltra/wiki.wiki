@@ -1,4 +1,5 @@
 #### 2.0.1-B69 (Upcoming)
+- Make Legacy Kiss ESC firmwares hidden by default in the GUI (Thank you ratpaws)
 
 #### 2.0.1-B68 (Latest)
 - Add CamCandy flashing tool
