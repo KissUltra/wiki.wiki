@@ -1,7 +1,11 @@
-#### 2.0.1-B69 (Upcoming)
-- Make Legacy Kiss ESC firmwares hidden by default in the GUI (Thank you ratpaws)
+#### 2.0.1-B70 (Upcoming)
 
-#### 2.0.1-B68 (Latest)
+#### 2.0.1-B69 (Latest)
+- Make Legacy Kiss ESC firmwares hidden by default in the GUI (Thank you ratpaws)
+- Add DJI VISOR support
+- Fixed weird blinks on DJI googles
+
+#### 2.0.1-B68
 - Add CamCandy flashing tool
 - Add support for Ultra Mini ESC
 - Fixed empty custom texts and callsings
